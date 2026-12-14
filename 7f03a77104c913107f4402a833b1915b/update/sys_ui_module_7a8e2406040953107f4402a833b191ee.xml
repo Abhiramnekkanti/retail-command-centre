@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ui_module">
+    <sys_ui_module action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <application display_value="HQ Store Task">be8e2406040953107f4402a833b191eb</application>
+        <filter/>
+        <name>HQ Store Tasks</name>
+        <order/>
+        <path/>
+        <path_relative_to_root>false</path_relative_to_root>
+        <roles>x_snc_retail_sto_0.hq_store_task_user</roles>
+        <sys_class_name>sys_ui_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 10:57:25</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>7a8e2406040953107f4402a833b191ee</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>HQ Store Tasks</sys_name>
+        <sys_package display_value="Retail Store Operations Command Centre" source="x_snc_retail_sto_0">7f03a77104c913107f4402a833b1915b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_update_name>sys_ui_module_7a8e2406040953107f4402a833b191ee</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 10:57:25</sys_updated_on>
+        <table>x_snc_retail_sto_0_hq_store_task</table>
+        <uncancelable>false</uncancelable>
+        <view_name/>
+    </sys_ui_module>
+</record_update>

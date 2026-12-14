@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_package_dependency_m2m">
+    <sys_package_dependency_m2m action="INSERT_OR_UPDATE">
+        <dependency display_value="Task table schema" source="com.glide.task">68a46ebf292103107f44f3a98c1824cb</dependency>
+        <min_version>1.0.0</min_version>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 09:51:51</sys_created_on>
+        <sys_id>468f9c4a048153107f4402a833b191b2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_package display_value="Retail Store Operations Command Centre" source="x_snc_retail_sto_0">7f03a77104c913107f4402a833b1915b</sys_package>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 09:51:51</sys_updated_on>
+    </sys_package_dependency_m2m>
+</record_update>

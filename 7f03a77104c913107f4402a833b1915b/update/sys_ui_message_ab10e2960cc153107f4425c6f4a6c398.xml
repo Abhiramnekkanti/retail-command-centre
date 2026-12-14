@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_message">
+    <sys_ui_message action="INSERT_OR_UPDATE">
+        <application>Virtual Agent</application>
+        <code/>
+        <commented_message/>
+        <key>report store issue</key>
+        <language>en</language>
+        <message>Report Store Issue</message>
+        <sys_class_name>sys_ui_message</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 13:52:08</sys_created_on>
+        <sys_id>ab10e2960cc153107f4425c6f4a6c398</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>report store issue</sys_name>
+        <sys_package display_value="Retail Store Operations Command Centre" source="x_snc_retail_sto_0">7f03a77104c913107f4402a833b1915b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_update_name>sys_ui_message_ab10e2960cc153107f4425c6f4a6c398</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 13:52:08</sys_updated_on>
+    </sys_ui_message>
+</record_update>

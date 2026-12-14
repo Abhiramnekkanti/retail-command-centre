@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_cs_topic_library_usage">
+    <sys_cs_topic_library_usage action="INSERT_OR_UPDATE">
+        <calling_cs_topic_id display_value="POS &amp; Printer Self-Help">4202b2a6fc4153107f44af018069dd5d</calling_cs_topic_id>
+        <library_cs_topic_id display_value="AI Output">fc4c14b2431cc21006650464dbb8f2a9</library_cs_topic_id>
+        <library_usage>{"type":"LibraryCall","library_topic_name":"AI Output","library_topic_id":"fc4c14b2431cc21006650464dbb8f2a9","library_topic_is_template":false,"parameter-mappings":[{"parameter-name":"definition","value":{"type":"String","mode":"script","value":"(function execute() {\n        var config = {\n            configuration: {\"description\":\"{{0}}\"}\n        };\n        return JSON.stringify(config);\n    })()"},"metadata":{"type":"String","list":false,"items":[],"use_items":false}},{"parameter-name":"inputs","metadata":{"type":"String","list":true,"items":[{"type":"String","mode":"string","value":"Say: Great! Glad the POS lane is back up. No ticket needed."}],"use_items":true}}],"return-value-mappings":[],"header_card_fields":[],"input_parameters_mode":"dynamic","output_parameters_mode":"dynamic","id":"ec160f31b7a744d0bb04a10585c77821","name":"POS Fixed","goal_id":"primary","applicability":{"type":"Applicability","mode":"script","value":"true"},"expert_mode":false}</library_usage>
+        <node_id>ec160f31b7a744d0bb04a10585c77821</node_id>
+        <sys_class_name>sys_cs_topic_library_usage</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 09:48:54</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>5a02b2a6fc4153107f44af018069ddc3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Retail Store Operations Command Centre" source="x_snc_retail_sto_0">7f03a77104c913107f4402a833b1915b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_update_name>sys_cs_topic_library_usage_5a02b2a6fc4153107f44af018069ddc3</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-12 09:48:54</sys_updated_on>
+    </sys_cs_topic_library_usage>
+</record_update>

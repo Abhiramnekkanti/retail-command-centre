@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="e0a0c80e048d13107f4402a833b19109" label="Region" max_length="40" name="x_snc_retail_sto_0_region" type="collection">
+        <element label="Regional Manager" max_length="32" name="regional_manager" reference="sys_user" type="reference"/>
+        <element label="Change freeze start" max_length="40" name="change_freeze_start" type="glide_date_time"/>
+        <element label="Peak trading hours" max_length="50" name="peak_trading_hours" type="string"/>
+        <element display="true" label="Name" max_length="100" name="name" type="string"/>
+        <element label="Change freeze end" max_length="40" name="change_freeze_end" type="glide_date_time"/>
+        <index name="index">
+            <element name="regional_manager"/>
+        </index>
+    </element>
+</database>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="0e97904a044153107f4402a833b19166" label="Store" max_length="40" name="x_snc_retail_sto_0_store" type="collection">
+        <element label="Store code" max_length="20" name="store_code" type="string"/>
+        <element label="Region" max_length="32" name="region" reference="x_snc_retail_sto_0_region" type="reference"/>
+        <element label="Store manager" max_length="32" name="store_manager" reference="sys_user" type="reference"/>
+        <element default="100" label="Compliance score" max_length="20" name="compliance_score" type="decimal"/>
+        <element display="true" label="Name" max_length="100" name="name" type="string"/>
+        <index name="index">
+            <element name="store_manager"/>
+        </index>
+        <index name="index2">
+            <element name="region"/>
+        </index>
+    </element>
+</database>

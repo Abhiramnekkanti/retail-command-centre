@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="6c4ee482040953107f4402a833b1910e" extends="task" label="HQ Store Task" max_length="40" name="x_snc_retail_sto_0_hq_store_task" type="collection">
+        <element choice="1" label="Review outcome" max_length="40" name="review_outcome" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Rework" value="rework"/>
+                <element inactive_on_update="false" label="Pending" value="pending"/>
+                <element inactive_on_update="false" label="Accepted" value="accepted"/>
+            </choice>
+        </element>
+        <element label="Store" max_length="32" name="store" reference="x_snc_retail_sto_0_store" type="reference"/>
+        <element label="Campaign type" max_length="32" name="campaign_type" reference="x_snc_retail_sto_0_campaign" type="reference"/>
+    </element>
+</database>

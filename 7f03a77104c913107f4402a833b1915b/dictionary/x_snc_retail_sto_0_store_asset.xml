@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="ade8140e044153107f4402a833b191d9" label="Store Asset" max_length="40" name="x_snc_retail_sto_0_store_asset" type="collection">
+        <element label="Temperature limit" max_length="20" name="temperature_limit" type="decimal"/>
+        <element label="Store" max_length="32" name="store" reference="x_snc_retail_sto_0_store" type="reference"/>
+        <element display="true" label="Asset tag" max_length="40" name="asset_tag" type="string"/>
+        <element choice="1" label="Asset type" max_length="40" name="asset_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Receipt printer" sequence="200" value="printer"/>
+                <element inactive_on_update="false" label="Freezer" sequence="400" value="freezer"/>
+                <element inactive_on_update="false" label="POS" sequence="100" value="pos"/>
+                <element inactive_on_update="false" label="Chiller" sequence="300" value="chiller"/>
+            </choice>
+        </element>
+        <element label="Criticality" max_length="40" name="criticality" type="integer"/>
+        <index name="index">
+            <element name="store"/>
+        </index>
+    </element>
+</database>

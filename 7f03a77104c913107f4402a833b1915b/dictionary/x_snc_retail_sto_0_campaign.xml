@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="13ec208a04c553107f4402a833b191e8" label="Campaign" max_length="40" name="x_snc_retail_sto_0_campaign" type="collection">
+        <element label="Instructions" max_length="4000" name="instructions" type="string"/>
+        <element display="true" label="Name" max_length="150" name="name" type="string"/>
+        <element label="Due date" max_length="40" name="due_date" type="glide_date_time"/>
+        <element choice="1" label="Campaign type" max_length="40" name="campaign_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Checklist" value="checklist"/>
+                <element inactive_on_update="false" label="Planogram" value="planogram"/>
+                <element inactive_on_update="false" label="Promo" value="promo"/>
+            </choice>
+        </element>
+        <element label="Target region" max_length="32" name="target_region" reference="sn_bm_client_region" type="reference"/>
+        <index name="index">
+            <element name="target_region"/>
+        </index>
+    </element>
+</database>

@@ -1,0 +1,946 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=729000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>store_issue__cold_chain_routing</internal_name>
+        <label_cache>[{"name":"Created_1.current.breach_duration_minutes","label":"Trigger - Record Created➛Store Issue Record➛Breach duration minutes","reference":"","reference_display":"Breach duration minutes","type":"integer","base_type":"integer","parent_table_name":"x_snc_retail_sto_0_store_issue","column_name":"breach_duration_minutes","usedInstances":{"e12c1b03-6e19-4392-9885-fc652a2280b1":["condition"]}},{"name":"Created_1.current.asset.temperature_limit","label":"Trigger - Record Created➛Store Issue Record➛Asset➛Temperature limit","reference":"","reference_display":"Temperature limit","type":"decimal","base_type":"decimal","parent_table_name":"x_snc_retail_sto_0_store_asset","column_name":"temperature_limit","usedInstances":{"e12c1b03-6e19-4392-9885-fc652a2280b1":["condition"]}},{"name":"Created_1.current.temperature_reading","label":"Trigger - Record Created➛Store Issue Record➛Temperature reading","reference":"","reference_display":"Temperature reading","type":"decimal","base_type":"decimal","parent_table_name":"x_snc_retail_sto_0_store_issue","column_name":"temperature_reading","usedInstances":{"e12c1b03-6e19-4392-9885-fc652a2280b1":["condition"]}},{"name":"Created_1.current","label":"Trigger - Record Created➛Store Issue Record","reference":"x_snc_retail_sto_0_store_issue","reference_display":"Store Issue","type":"reference","base_type":"reference","usedInstances":{"c9f1a80b-5ab7-4ac5-8751-4934d2fba007":["record"],"33a0cbbc-9b66-4cf4-9473-7e92b51af460":["record"]},"attributes":{}},{"name":"f8645b16-b3ba-41e6-ba19-e69b7861a5a7.Record","label":"1 - Look Up Record➛Group Record","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","usedInstances":{"c9f1a80b-5ab7-4ac5-8751-4934d2fba007":["assignment_group"],"33a0cbbc-9b66-4cf4-9473-7e92b51af460":["assignment_group"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}}]</label_cache>
+        <master_snapshot>802c2d0a04c193107f4402a833b191f0</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Store Issue - Cold Chain Routing</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>142c6d0a04c193107f4402a833b19141</remote_trigger_id>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 15:14:19</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>755969c204c193107f4402a833b19187</sys_id>
+        <sys_mod_count>15</sys_mod_count>
+        <sys_name>Store Issue - Cold Chain Routing</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Retail Store Operations Command Centre" source="x_snc_retail_sto_0">7f03a77104c913107f4402a833b1915b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_update_name>sys_hub_flow_755969c204c193107f4402a833b19187</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:26:30</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>a42c6d0a04c193107f4402a833b191be</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=755969c204c193107f4402a833b19187"/>
+    <sys_variable_value action="delete_multiple" query="document_key=755969c204c193107f4402a833b19187"/>
+    <sys_flow_record_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="x_snc_retail_sto_0_store_issue">issue_category=cold_chain<item display_value="Cold Chain" endquery="false" field="issue_category" goto="false" newquery="false" operator="=" or="false" value="cold_chain"/>
+        </condition>
+        <name/>
+        <on_delete>false</on_delete>
+        <on_insert>true</on_insert>
+        <on_update>false</on_update>
+        <published_version/>
+        <run_flow_in>background</run_flow_in>
+        <run_on_extended>false</run_on_extended>
+        <run_when_setting>both</run_when_setting>
+        <run_when_user_list/>
+        <run_when_user_setting>any</run_when_user_setting>
+        <sys_class_name>sys_flow_record_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 15:26:30</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>142c6d0a04c193107f4402a833b19141</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:26:30</sys_updated_on>
+        <table>x_snc_retail_sto_0_store_issue</table>
+        <trigger_definition/>
+    </sys_flow_record_trigger>
+    <sys_trigger_runner_mapping action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <data>{"run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any","run_on_extended":"false"}</data>
+        <identifier>755969c204c193107f4402a833b19187</identifier>
+        <identifier_type>flow</identifier_type>
+        <runner>FDTriggerRunner</runner>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 15:26:30</sys_created_on>
+        <sys_id>142c6d0a04c193107f4402a833b19142</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:26:30</sys_updated_on>
+        <trigger display_value="">142c6d0a04c193107f4402a833b19141</trigger>
+    </sys_trigger_runner_mapping>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=755969c204c193107f4402a833b19187^sys_idNOT IN142c6d0a04c193107f4402a833b19142"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=755969c204c193107f4402a833b19187"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=755969c204c193107f4402a833b19187^sys_idNOT IN395969c204c193107f4402a833b19188"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>755969c204c193107f4402a833b19187</id>
+        <name>Store Issue - Cold Chain Routing</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 15:14:19</sys_created_on>
+        <sys_id>395969c204c193107f4402a833b19188</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:14:19</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=395969c204c193107f4402a833b19188"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=755969c204c193107f4402a833b19187^sys_idNOT IN8789210604c193107f4402a833b19136,cf89edc204c193107f4402a833b191f5"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Store Issue - Cold Chain Routing">755969c204c193107f4402a833b19187</model>
+        <model_id>755969c204c193107f4402a833b19187</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_755969c204c193107f4402a833b19187</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 15:15:13</sys_created_on>
+        <sys_id>8789210604c193107f4402a833b19136</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:26:28</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=8789210604c193107f4402a833b19136"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Store Issue - Cold Chain Routing">755969c204c193107f4402a833b19187</model>
+        <model_id>755969c204c193107f4402a833b19187</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_755969c204c193107f4402a833b19187</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 15:15:13</sys_created_on>
+        <sys_id>cf89edc204c193107f4402a833b191f5</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:26:28</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=cf89edc204c193107f4402a833b191f5"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=755969c204c193107f4402a833b19187"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=755969c204c193107f4402a833b19187"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=755969c204c193107f4402a833b19187^sys_idNOT IN3e892dc204c193107f4402a833b19156"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Store Issue - Cold Chain Routing">755969c204c193107f4402a833b19187</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 15:15:12</sys_created_on>
+        <sys_id>3e892dc204c193107f4402a833b19156</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:26:28</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VYW2/iOBT+K1GediVGygVK6dss7WgrdVsJmN2HbhU5voC1xmESJx1m1P++x7lAyIVCgQ59QcI2Pt/5/Pk7xzz+NAXyqTCvzAnyBTU7JpeKhhKJyXJBYVjpYU+iuZ6bI0mQCsKleaXCmHZMFgbzCZ0vBFKwmCERwWAQEhqaV3bHTJCI6XgZ3RLYCX6fbpPvaebT8P27F0nshVQhLrxIBZ6lP0Pq8SiK9ULCIwix/DtfP9aTxm0+iWdckJBK8+rxqWMuUAhBlAbwszKlICNvI13jPsuLa3yYYTRwqIVd23Ucy3Iuu7Z/4fq2Q1xELQvWVbmq5KMaKFuTQb8rKgklK55qbIYUkQcplqsVMziMjLk5+h7xH7D7paXXMQpZYZrNrb56OU/ZMJ4FHNOHheKBzEYynNlkIOK5vM/wa4YpQ7FQBcMwEkewH11oyBpEjoiNZ8HzqAj4hcs0u3xSBBiJ1TekVMj9WNFIHwXjAg7Fy7iJgjhM0Y9uhg+ja++fz5Phnzcjb3Qznoxuh5Oba/Mlzcv7FusdM4Q5Fi9L52Uliy+cCn2AMp77gKZjRjjkC/UZK54UqnzprJU+DCThKSs1teNiKtpUe5H9NrlbVqvgcSliIfpU2x6GnaYQ4t/YslwCp0I8PENcvlnXw3IGqa4vLhAiFLXo2mclXZeZaYCuGkgqZ79N4fnILhLvWtYvEnluam/V+DwgVFyvtzNhcjoF1XO5iJVm6xlJFXngcIjAQa951EsB02uiz3KrK/91zYexhC281QnVlZ8SuWL0jkeQwCPc2zH9FmfH8AlMjBXkpRFgObvLI4xiaQRwsvBh4DgE7pRRGCO7naNpTjlsKChWJZWwr1H5219wM7iclpJow5ByVoOwig7iM4qEMyjRgViejmkK9SNJKtxWyt7bPaE429QPbJsxnzLH6ms3sC3XZ7bVt3qIEdeysFPygzrEVuyqIqOT+MJ+rhClAhY76LNKfA7eKt+gncSVbCqzIEELJzef4XGg2UeC5mhoFRN193LRlViz4etNzW5L7cgdBiIJgl+QXc1UL9jBNZkInj3e1Cvs6Zg+wv9NwyCWpOpZOoTBpbFeYfyW0/n76dyTQRO9Hc/minPyzfWhFLJGcnkyx3SZ7Q9ol1pglC54pN8bDHyMHMb6F33q2BXHXINrRPwhnPIVSSZNmm5zzUY5JU0q3MMvDwBY8869AR7umrlcGz0zm/sY7vg8o9IDqKEntP/VTHIqOKHF3HE9oBY6Wd/6Y/nAXZ6Ujs4uB7hn9/u4D28ocAHWpT6yu04PDfoX7mWv4gI1eNugqwa23uVlFS2jFEiLQ3zNps7rr4RTSjmiSunCdXC1l9Aep1ugLGapxOpTMlLfCULjPpCfbtfrjDGFypm+tk9U9ncBpY/deFdUfqBmtTYEkPwB4xtIdHPbwtnZve4qiko2cz3R6452L3sD5ja7FBs0udQaYjv4s+9adrxVSev9bGpfdr0VSePlau033iDsinjKjciWTulYpNhHJ8U5HSnuwd1ZcUNbn7RvAfuBqmDamhyxFGoI1AtY2eGvAwMmDIhpcGbk/5RSYvhLQ80oMCygK4f4hgZzqLVvqTx1ZCt9/1Jc2SugVhBh2MgbtvOrdRXdvMfbnJI+6vXclq58UH2bN8F8JYuzr3x736Sk6WJuLX/77Vvds7EAloS8qZMdS9tRs26ub4dl3VjhXsv68Nq17Z+FBhRnWpWe/gdBEvH8miAAAA==</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=755969c204c193107f4402a833b19187^sys_idNOT IN79b9650604c193107f4402a833b19188,dabaa18604c193107f4402a833b191e4,998ba9c604c193107f4402a833b19188"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Record">9d09f99587003300663ca1bb36cb0ba3</action_type>
+        <action_type_parent display_value="Look Up Record">b93f42810b30030085c083eb37673a63</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>9d09f99587003300663ca1bb36cb0ba3</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Store Issue - Cold Chain Routing">755969c204c193107f4402a833b19187</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 15:15:58</sys_created_on>
+        <sys_id>79b9650604c193107f4402a833b19188</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:28:17</sys_updated_on>
+        <ui_id>f8645b16-b3ba-41e6-ba19-e69b7861a5a7</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VY227jNhD9FUHPjiv5JjtvRQIXC2w3wCbdl+2CoETKJkqTWpJK1gny7x2KlC3Y8kWoAyToI2eG5JmZc0a0v7+EjITXIZlFs3w2G0+TKBoOo2gyGWY4TtPhJEujFI/CXijwikKkwSmnsHzEvLRrvdao1FShhZJlAQ7CdMHx+pv3/+HN2ZJxoqgIr7//6IUFVnCcoSq8ftlxnYuH45RyCH3wgHbwmXWxWaLK52yfm9uCL84hFbFQol5IfxkqCAUMOeaa9sIVFgQbqdYbi6KY3Am+NSyZMHBiaIN/afYM904jG5dTyCqjzrdZIl8hZ85vscH3RpWZKZUPzZaSZVS7ehCa45Kbm6bNBdwVhknhtri03W7Jy5X44soRbg6oGwIW6BcitLCJWuQ+jfx+KZ++1ijnTFQ18U4uM8w3K2yMYmlpLJ6XkHK6goPQChcFEwtUKPnIqs2AZdVfcFj0cy6f4FLNFqKPMwu8D3XF/TnYbyvzN6yYzeJPOAY2AyDGgSHItVDLUlWlfEQZL3XlUFhod1b42rNMvOFY623mUHL0s7S4XR18xsgVzW7JFCvM73DEI/XJvfZqSYyPUnC2pVwmBWEWhW7owvr+LmErmeOMcfBTva+OA1EdxXIaaS2WmybUNvheNnu2z20HeNnEF5PNKIo+knDg8venm+5KcCU4IYeYHCUZ2fJJS2WQq2VDD/vc78zzMyDUPL+zzAzS9SFUnuY5o5y0fR3m1rHzdRj8P78O75LkAIgg1z0mOBPVpx6AvhX7x0epl8Y7PKvo1XgjWRvW2b4GcGBk8NxZCWfAqZVwD3cHDw5PC8R63leU2Z31tdELYHgxAQwHlxHAyybNTSFbal6/7mw36/hnG49344GCjQ3xa5vAOt0Zd71z8Lov4GEnBTfJ5jy3Bzh34WfgAUX23nIELGGrvw85/aInRhbUbG+vo4g0T5j/0+b3jEN1o6r03uBJGR/9VZM2npQsRyvoHCvg5atoBuTQCCuKclkKgvybd0sk28mcKW188P6g+UpBPyKQIMzALGlQRQeb6I4f4tN51KX8lAd1Iv42HUAiQZVIsEmkW9pdhtbogo/TSw+tOWa86gb8nCka7aRKSXVgcJ1o5BFGnDnVzgQVXxTUfx97bRJoHX8nsH6I38aXH00ZxelogCfJMI6jKI5IEk2TJJ5O0nyCk1G+1ShCWmQwTeHkHKgCx6OaGnWfo/3540Zq10FzBqqagrdS2B/Sg8QEFhb0N6hhnQbuB0oqJadY7EyUB/hO/Db3+D1fx+9uqnyIf4pK9rBbaWdqrfVbvRtK9pdgP0v6yVJsSqPBNCbZ1TSJk6tRTiZXM4LHV3iWjpMhodkov+RT4Me/ZmXQzXIVAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=79b9650604c193107f4402a833b19188"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Store Issue - Cold Chain Routing">755969c204c193107f4402a833b19187</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id>e12c1b03-6e19-4392-9885-fc652a2280b1</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 15:20:21</sys_created_on>
+        <sys_id>dabaa18604c193107f4402a833b191e4</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:28:17</sys_updated_on>
+        <ui_id>c9f1a80b-5ab7-4ac5-8751-4934d2fba007</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1W227iMBD9FSvPgJJyKeWtC4taqZcVXfWlW6KJM4BVx87aDi2L+PedJIaituq22r5UuzwEPBf7zPGcCTfrQKTBIOhgGkZHUY+3o3b7IAwP+p0o6bWT6CBtA2IUNAIFGVKkQa5NSuslyKI0rNdDg+AwjaMWL4xB5TYb8qfC5hJW1z6MLHwhZEr+YHBz2whyMLSjQxMM1k9cb4UkIUFJoZMtpqcY3Sov16nmRUa4YrE1nvnMkfew0xF5KKmEE4WNAB8cqhQJyAykxUaQgUrBabMKBs4UZKCi00slV7uIhVCuLjSDByt+0cmdsIybIVXGPQm7ZewJqs2zETi4op25K8yOLy042pqTFGdQSDfct9UBl7kTWtUpDhK5zdayyNRFzUiw22DvPgpLIDAv6yyR12XNrhb6frIFORaqosSXKDUHuVuBc0YkhSvhrAOUWHGcQZ4LNY9zo5eiSiYoWWsuadGaSX1PZ1oxVy3gJe4WsQqtMdlHlfkajCiLOKdtKHnTCOzKDiVY+1gKcRj/LEokdWG+hLhioaIgrjqhTOZG5O6YjlqiB75p+KZPuq91GD96bKi9PR8b/yG2iscGHQgZW6fjsHwajIW1BT5XwFXpZKfe+T4xvAHqVgzfqxZ4GbrXwzPb2X4uu6gdXg3dD1ND/zOpwZfx6eXwJxGEB6+O2b1Oqvre7gkgN0Ib4VY/ijBsp9FUZDkVEVsavuhtYTjdRpFSwGpVO4Zapk2+AKFYQna+GDCHGVUI5YUzSPQSmRSZcGymDauSkLVDllFG0y+/RWwMXEjhBNopUUJ8VZzPjS7y+qD1etbvdbpJ1Gsm7QSanQjpF0RHTewdJYf9XgRdOGzVb5DNZnqvzV2sNF1inU9nDC/PRs3hyfHpBfsy+Xo8PBmwY4mG3nhsgnO6M5DsHBTM0bTYcIH8jtEcoCc4ZoSlb5WyIqeLRXZVOXThqAdeGBH/Gf1rRt83V9/Q/du5OhYoU/uCHLZDldiWhCiu5fFksHonu/bO3V+ND5uuUS+sPp9oxv4z/zhufwOs+8UoaAsAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=dabaa18604c193107f4402a833b191e4"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Store Issue - Cold Chain Routing">755969c204c193107f4402a833b19187</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>ddaddbe4-8dd7-4264-a7a5-5b4d661759bc</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 15:23:50</sys_created_on>
+        <sys_id>998ba9c604c193107f4402a833b19188</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:28:17</sys_updated_on>
+        <ui_id>33a0cbbc-9b66-4cf4-9473-7e92b51af460</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVTW/iMBD9K1HOECUEKHBbgZAqddtVu+qlW6KJPQFLTpy1nbYs4r/vJHEoaqtuK/WClkOE58N+73lmfLfzBfdn/hB5GE2jMYujOB6E4WAyjNJxnEYDHgNi5Pf8AnKkSI1MaU7rB5BVbdjt5hrBIk+igFVaY2H3e/JzYUoJ21sXRha2EZKT35/d3ff8EjTtaFH7s90L10chSUhRUuh1h+klRrst6zVXrMoJVyI644XLXDiPd74gDyXVcKKw5+OTxYIjAclAGuz5ORQcrNJbf2Z1RQYiza8KuT1EbERhW6I5PBnxh04ehnVchsSMOREOy8QJ1JqzBVi4oZ2ZrfRBLyUYmlYTjhlU0s6PbW3AVWmFKtoUC6nsspWs8uKyVcQ/bHB0H5UhEFjWPGvkLa3sZqMerzuQS1E0kjiKUjGQhxVYq0Va2RrOzkeJjcY5lKUo1kmp1YNokglKHqwlLYJMqkc604h1EQCrcQekKgRLsi8a8y1oUZP4TttQ8r7nm62ZSzDmmQppmPyuaiQtMUchaVRoJEiaSqiTmRal/UZHPaADvu+5ok9H71UYmz4X1NGez4X/lJiCJRotCJkYq5Kw/mpMhDEVvu6Am9rpnTvn55rhA1C7ZvjZlMDb0F0/vLJdHOd6l63DdcPoy7phckrd4GicfDv8qwnCwbtj9qiSmro3Rw1QaqG0sNtfVRjGfLASeUkkEkPDF1vb2WjVBVGjgFFFa58ryftsA6LwQILOvarW1YtDLydTvwlC78fAWwITUliBZkWUSY9G07VWVdnutNtlk/FwlEbjfhqn0B9GSP8gmvZxPE3PJuMIRnAWtC/EW+/SaZL43PT4wB1302MpUHLzxqV3owNzUs9i0hbBi/HhnN6tcx4e1C+bIdE4bH4nNEn+m3f1/i+aZg8oTgoAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=998ba9c604c193107f4402a833b19188"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=755969c204c193107f4402a833b19187"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=755969c204c193107f4402a833b19187^sys_idNOT INbdf96d0604c193107f4402a833b1910f,547be1c604c193107f4402a833b19183"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">771c2d0a04c193107f4402a833b191b3</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Store Issue - Cold Chain Routing">755969c204c193107f4402a833b19187</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 15:17:02</sys_created_on>
+        <sys_id>bdf96d0604c193107f4402a833b1910f</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:26:28</sys_updated_on>
+        <ui_id>e12c1b03-6e19-4392-9885-fc652a2280b1</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Vy27bMBD8lUJnQdAjNhrfghQBCrQN0AS5tKmwIlc2UYpU+bDjGvr3LvWw3cZBjaKHHnoTh1zu7HAG2kXau9Y7e6+vrBVLFS0+PcaRUAGj710keLSI6hTq7JJlrMjnRZ6m+euLrJoXVZbzAhCKKI4UNEgnmVZcOKFV2QNxtAbpwwZ9cmFbCduHA8JWQnKDY9cWDNU4NNFi98uW27ZYSqhQUuGdM0ItqfxcblPh9UTu1bseeZl16Ee4nTppwwOtLI0jfHKoOFLrGqTFOGpAcXDabPeIQeC3Sh6AlVBumLiBJyu+0935bBYO1kgzslGO/bIcpZpU0oLhbRsIDoiDSk4Saukb9WGYI4iMNXjpjkT2lu7DNpAOLEZK9d1Kbz5ODW+E6gccN6VmIPcrcCRD5R3a8DAosaGLygbalsQpW6PXoi8mLk2ylLRIaqk31DQ4KgEWiCekESQ3hL/p4QcwIkzxnq6h4oFmBVawsncfXecMjdD1spTffCA0DDiOUg5q0AHLjGjdFfVZ48i6i0frXsKsnmXp7LQ9LuYnTHDk2t3umh7TIS+zhHlDWrmkIoStSu4N9JZphAradN1nn6YFFumXU1UOG5oTnDdYBn+QdFPFqeNgLf5cJEUjXNc9z9E/yfFvJPuMp3uW7NPP+UKc89/EORjwzDSnafo/zsdxFrYcYjnO1jf/4zQ/hkgOHezgG45MWCJyH7C30/8qbGzJAIIdQxttvoYRDlj3A3eHW635BgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">f31c2d0a04c193107f4402a833b191b6</block>
+        <comment/>
+        <connected_to>e12c1b03-6e19-4392-9885-fc652a2280b1</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Store Issue - Cold Chain Routing">755969c204c193107f4402a833b19187</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>4</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 15:23:30</sys_created_on>
+        <sys_id>547be1c604c193107f4402a833b19183</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:26:28</sys_updated_on>
+        <ui_id>ddaddbe4-8dd7-4264-a7a5-5b4d661759bc</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=755969c204c193107f4402a833b19187"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=755969c204c193107f4402a833b19187"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_755969c204c193107f4402a833b19187</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 15:15:13</sys_created_on>
+        <sys_id>4389210604c193107f4402a833b19132</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Retail Store Operations Command Centre" source="x_snc_retail_sto_0">7f03a77104c913107f4402a833b1915b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:15:13</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_755969c204c193107f4402a833b19187</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 15:15:13</sys_created_on>
+        <sys_id>4389210604c193107f4402a833b19149</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Retail Store Operations Command Centre" source="x_snc_retail_sto_0">7f03a77104c913107f4402a833b1915b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:15:13</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_755969c204c193107f4402a833b19187"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_755969c204c193107f4402a833b19187"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>store_issue__cold_chain_routing</internal_name>
+        <label_cache>[{"name":"Created_1.current.breach_duration_minutes","label":"Trigger - Record Created➛Store Issue Record➛Breach duration minutes","reference":"","reference_display":"Breach duration minutes","type":"integer","base_type":"integer","parent_table_name":"x_snc_retail_sto_0_store_issue","column_name":"breach_duration_minutes","usedInstances":{"e12c1b03-6e19-4392-9885-fc652a2280b1":["condition"]}},{"name":"Created_1.current.asset.temperature_limit","label":"Trigger - Record Created➛Store Issue Record➛Asset➛Temperature limit","reference":"","reference_display":"Temperature limit","type":"decimal","base_type":"decimal","parent_table_name":"x_snc_retail_sto_0_store_asset","column_name":"temperature_limit","usedInstances":{"e12c1b03-6e19-4392-9885-fc652a2280b1":["condition"]}},{"name":"Created_1.current.temperature_reading","label":"Trigger - Record Created➛Store Issue Record➛Temperature reading","reference":"","reference_display":"Temperature reading","type":"decimal","base_type":"decimal","parent_table_name":"x_snc_retail_sto_0_store_issue","column_name":"temperature_reading","usedInstances":{"e12c1b03-6e19-4392-9885-fc652a2280b1":["condition"]}},{"name":"Created_1.current","label":"Trigger - Record Created➛Store Issue Record","reference":"x_snc_retail_sto_0_store_issue","reference_display":"Store Issue","type":"reference","base_type":"reference","usedInstances":{"c9f1a80b-5ab7-4ac5-8751-4934d2fba007":["record"],"33a0cbbc-9b66-4cf4-9473-7e92b51af460":["record"]},"attributes":{}},{"name":"f8645b16-b3ba-41e6-ba19-e69b7861a5a7.Record","label":"1 - Look Up Record➛Group Record","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","usedInstances":{"c9f1a80b-5ab7-4ac5-8751-4934d2fba007":["assignment_group"],"33a0cbbc-9b66-4cf4-9473-7e92b51af460":["assignment_group"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}}]</label_cache>
+        <master>true</master>
+        <name>Store Issue - Cold Chain Routing</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Store Issue - Cold Chain Routing">755969c204c193107f4402a833b19187</parent_flow>
+        <remote_trigger_id/>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 15:26:29</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>802c2d0a04c193107f4402a833b191f0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:26:29</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=802c2d0a04c193107f4402a833b191f0"/>
+    <sys_variable_value action="delete_multiple" query="document_key=802c2d0a04c193107f4402a833b191f0"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=802c2d0a04c193107f4402a833b191f0"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=802c2d0a04c193107f4402a833b191f0^sys_idNOT IN842c2d0a04c193107f4402a833b191f1"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>802c2d0a04c193107f4402a833b191f0</id>
+        <name>Store Issue - Cold Chain Routing</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 15:26:29</sys_created_on>
+        <sys_id>842c2d0a04c193107f4402a833b191f1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:26:29</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=842c2d0a04c193107f4402a833b191f1"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=802c2d0a04c193107f4402a833b191f0^sys_idNOT IN482c2d0a04c193107f4402a833b191f2,802c6d0a04c193107f4402a833b19105"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Store Issue - Cold Chain Routing">802c2d0a04c193107f4402a833b191f0</model>
+        <model_id>802c2d0a04c193107f4402a833b191f0</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_802c2d0a04c193107f4402a833b191f0</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 15:26:29</sys_created_on>
+        <sys_id>482c2d0a04c193107f4402a833b191f2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:26:29</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=482c2d0a04c193107f4402a833b191f2"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Store Issue - Cold Chain Routing">802c2d0a04c193107f4402a833b191f0</model>
+        <model_id>802c2d0a04c193107f4402a833b191f0</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_802c2d0a04c193107f4402a833b191f0</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 15:26:29</sys_created_on>
+        <sys_id>802c6d0a04c193107f4402a833b19105</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:26:29</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=802c6d0a04c193107f4402a833b19105"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=802c2d0a04c193107f4402a833b191f0"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=802c2d0a04c193107f4402a833b191f0"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=802c2d0a04c193107f4402a833b191f0^sys_idNOT INcc2c6d0a04c193107f4402a833b1911a"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Store Issue - Cold Chain Routing">802c2d0a04c193107f4402a833b191f0</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 15:26:29</sys_created_on>
+        <sys_id>cc2c6d0a04c193107f4402a833b1911a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:26:29</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VYW2/iOBT+K1GediVGygVK6dss7WgrdVsJmN2HbhU5voC1xmESJx1m1P++x7lAyIVCgQ59QcI2Pt/5/Pk7xzz+NAXyqTCvzAnyBTU7JpeKhhKJyXJBYVjpYU+iuZ6bI0mQCsKleaXCmHZMFgbzCZ0vBFKwmCERwWAQEhqaV3bHTJCI6XgZ3RLYCX6fbpPvaebT8P27F0nshVQhLrxIBZ6lP0Pq8SiK9ULCIwix/DtfP9aTxm0+iWdckJBK8+rxqWMuUAhBlAbwszKlICNvI13jPsuLa3yYYTRwqIVd23Ucy3Iuu7Z/4fq2Q1xELQvWVbmq5KMaKFuTQb8rKgklK55qbIYUkQcplqsVMziMjLk5+h7xH7D7paXXMQpZYZrNrb56OU/ZMJ4FHNOHheKBzEYynNlkIOK5vM/wa4YpQ7FQBcMwEkewH11oyBpEjoiNZ8HzqAj4hcs0u3xSBBiJ1TekVMj9WNFIHwXjAg7Fy7iJgjhM0Y9uhg+ja++fz5Phnzcjb3Qznoxuh5Oba/Mlzcv7FusdM4Q5Fi9L52Uliy+cCn2AMp77gKZjRjjkC/UZK54UqnzprJU+DCThKSs1teNiKtpUe5H9NrlbVqvgcSliIfpU2x6GnaYQ4t/YslwCp0I8PENcvlnXw3IGqa4vLhAiFLXo2mclXZeZaYCuGkgqZ79N4fnILhLvWtYvEnluam/V+DwgVFyvtzNhcjoF1XO5iJVm6xlJFXngcIjAQa951EsB02uiz3KrK/91zYexhC281QnVlZ8SuWL0jkeQwCPc2zH9FmfH8AlMjBXkpRFgObvLI4xiaQRwsvBh4DgE7pRRGCO7naNpTjlsKChWJZWwr1H5219wM7iclpJow5ByVoOwig7iM4qEMyjRgViejmkK9SNJKtxWyt7bPaE429QPbJsxnzLH6ms3sC3XZ7bVt3qIEdeysFPygzrEVuyqIqOT+MJ+rhClAhY76LNKfA7eKt+gncSVbCqzIEELJzef4XGg2UeC5mhoFRN193LRlViz4etNzW5L7cgdBiIJgl+QXc1UL9jBNZkInj3e1Cvs6Zg+wv9NwyCWpOpZOoTBpbFeYfyW0/n76dyTQRO9Hc/minPyzfWhFLJGcnkyx3SZ7Q9ol1pglC54pN8bDHyMHMb6F33q2BXHXINrRPwhnPIVSSZNmm5zzUY5JU0q3MMvDwBY8869AR7umrlcGz0zm/sY7vg8o9IDqKEntP/VTHIqOKHF3HE9oBY6Wd/6Y/nAXZ6Ujs4uB7hn9/u4D28ocAHWpT6yu04PDfoX7mWv4gI1eNugqwa23uVlFS2jFEiLQ3zNps7rr4RTSjmiSunCdXC1l9Aep1ugLGapxOpTMlLfCULjPpCfbtfrjDGFypm+tk9U9ncBpY/deFdUfqBmtTYEkPwB4xtIdHPbwtnZve4qiko2cz3R6452L3sD5ja7FBs0udQaYjv4s+9adrxVSev9bGpfdr0VSePlau033iDsinjKjciWTulYpNhHJ8U5HSnuwd1ZcUNbn7RvAfuBqmDamhyxFGoI1AtY2eGvAwMmDIhpcGbk/5RSYvhLQ80oMCygK4f4hgZzqLVvqTx1ZCt9/1Jc2SugVhBh2MgbtvOrdRXdvMfbnJI+6vXclq58UH2bN8F8JYuzr3x736Sk6WJuLX/77Vvds7EAloS8qZMdS9tRs26ub4dl3VjhXsv68Nq17Z+FBhRnWpWe/gdBEvH8miAAAA==</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=802c2d0a04c193107f4402a833b191f0^sys_idNOT IN442c6d0a04c193107f4402a833b19118,c02c6d0a04c193107f4402a833b19119,882c6d0a04c193107f4402a833b19119"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Record">9d09f99587003300663ca1bb36cb0ba3</action_type>
+        <action_type_parent display_value="Look Up Record">b93f42810b30030085c083eb37673a63</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>9d09f99587003300663ca1bb36cb0ba3</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Store Issue - Cold Chain Routing">802c2d0a04c193107f4402a833b191f0</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 15:26:29</sys_created_on>
+        <sys_id>442c6d0a04c193107f4402a833b19118</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:26:29</sys_updated_on>
+        <ui_id>f8645b16-b3ba-41e6-ba19-e69b7861a5a7</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VY227jNhD9FUHPjiv5JjtvRQIXC2w3wCbdl+2CoETKJkqTWpJK1gny7x2KlC3Y8kWoAyToI2eG5JmZc0a0v7+EjITXIZlFs3w2G0+TKBoOo2gyGWY4TtPhJEujFI/CXijwikKkwSmnsHzEvLRrvdao1FShhZJlAQ7CdMHx+pv3/+HN2ZJxoqgIr7//6IUFVnCcoSq8ftlxnYuH45RyCH3wgHbwmXWxWaLK52yfm9uCL84hFbFQol5IfxkqCAUMOeaa9sIVFgQbqdYbi6KY3Am+NSyZMHBiaIN/afYM904jG5dTyCqjzrdZIl8hZ85vscH3RpWZKZUPzZaSZVS7ehCa45Kbm6bNBdwVhknhtri03W7Jy5X44soRbg6oGwIW6BcitLCJWuQ+jfx+KZ++1ijnTFQ18U4uM8w3K2yMYmlpLJ6XkHK6goPQChcFEwtUKPnIqs2AZdVfcFj0cy6f4FLNFqKPMwu8D3XF/TnYbyvzN6yYzeJPOAY2AyDGgSHItVDLUlWlfEQZL3XlUFhod1b42rNMvOFY623mUHL0s7S4XR18xsgVzW7JFCvM73DEI/XJvfZqSYyPUnC2pVwmBWEWhW7owvr+LmErmeOMcfBTva+OA1EdxXIaaS2WmybUNvheNnu2z20HeNnEF5PNKIo+knDg8venm+5KcCU4IYeYHCUZ2fJJS2WQq2VDD/vc78zzMyDUPL+zzAzS9SFUnuY5o5y0fR3m1rHzdRj8P78O75LkAIgg1z0mOBPVpx6AvhX7x0epl8Y7PKvo1XgjWRvW2b4GcGBk8NxZCWfAqZVwD3cHDw5PC8R63leU2Z31tdELYHgxAQwHlxHAyybNTSFbal6/7mw36/hnG49344GCjQ3xa5vAOt0Zd71z8Lov4GEnBTfJ5jy3Bzh34WfgAUX23nIELGGrvw85/aInRhbUbG+vo4g0T5j/0+b3jEN1o6r03uBJGR/9VZM2npQsRyvoHCvg5atoBuTQCCuKclkKgvybd0sk28mcKW188P6g+UpBPyKQIMzALGlQRQeb6I4f4tN51KX8lAd1Iv42HUAiQZVIsEmkW9pdhtbogo/TSw+tOWa86gb8nCka7aRKSXVgcJ1o5BFGnDnVzgQVXxTUfx97bRJoHX8nsH6I38aXH00ZxelogCfJMI6jKI5IEk2TJJ5O0nyCk1G+1ShCWmQwTeHkHKgCx6OaGnWfo/3540Zq10FzBqqagrdS2B/Sg8QEFhb0N6hhnQbuB0oqJadY7EyUB/hO/Db3+D1fx+9uqnyIf4pK9rBbaWdqrfVbvRtK9pdgP0v6yVJsSqPBNCbZ1TSJk6tRTiZXM4LHV3iWjpMhodkov+RT4Me/ZmXQzXIVAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=442c6d0a04c193107f4402a833b19118"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Store Issue - Cold Chain Routing">802c2d0a04c193107f4402a833b191f0</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id>e12c1b03-6e19-4392-9885-fc652a2280b1</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 15:26:29</sys_created_on>
+        <sys_id>c02c6d0a04c193107f4402a833b19119</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:26:29</sys_updated_on>
+        <ui_id>c9f1a80b-5ab7-4ac5-8751-4934d2fba007</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1W227iMBD9FSvPgJJyKeWtC4taqZcVXfWlW6KJM4BVx87aDi2L+PedJIaituq22r5UuzwEPBf7zPGcCTfrQKTBIOhgGkZHUY+3o3b7IAwP+p0o6bWT6CBtA2IUNAIFGVKkQa5NSuslyKI0rNdDg+AwjaMWL4xB5TYb8qfC5hJW1z6MLHwhZEr+YHBz2whyMLSjQxMM1k9cb4UkIUFJoZMtpqcY3Sov16nmRUa4YrE1nvnMkfew0xF5KKmEE4WNAB8cqhQJyAykxUaQgUrBabMKBs4UZKCi00slV7uIhVCuLjSDByt+0cmdsIybIVXGPQm7ZewJqs2zETi4op25K8yOLy042pqTFGdQSDfct9UBl7kTWtUpDhK5zdayyNRFzUiw22DvPgpLIDAv6yyR12XNrhb6frIFORaqosSXKDUHuVuBc0YkhSvhrAOUWHGcQZ4LNY9zo5eiSiYoWWsuadGaSX1PZ1oxVy3gJe4WsQqtMdlHlfkajCiLOKdtKHnTCOzKDiVY+1gKcRj/LEokdWG+hLhioaIgrjqhTOZG5O6YjlqiB75p+KZPuq91GD96bKi9PR8b/yG2iscGHQgZW6fjsHwajIW1BT5XwFXpZKfe+T4xvAHqVgzfqxZ4GbrXwzPb2X4uu6gdXg3dD1ND/zOpwZfx6eXwJxGEB6+O2b1Oqvre7gkgN0Ib4VY/ijBsp9FUZDkVEVsavuhtYTjdRpFSwGpVO4Zapk2+AKFYQna+GDCHGVUI5YUzSPQSmRSZcGymDauSkLVDllFG0y+/RWwMXEjhBNopUUJ8VZzPjS7y+qD1etbvdbpJ1Gsm7QSanQjpF0RHTewdJYf9XgRdOGzVb5DNZnqvzV2sNF1inU9nDC/PRs3hyfHpBfsy+Xo8PBmwY4mG3nhsgnO6M5DsHBTM0bTYcIH8jtEcoCc4ZoSlb5WyIqeLRXZVOXThqAdeGBH/Gf1rRt83V9/Q/du5OhYoU/uCHLZDldiWhCiu5fFksHonu/bO3V+ND5uuUS+sPp9oxv4z/zhufwOs+8UoaAsAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=c02c6d0a04c193107f4402a833b19119"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Store Issue - Cold Chain Routing">802c2d0a04c193107f4402a833b191f0</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>ddaddbe4-8dd7-4264-a7a5-5b4d661759bc</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 15:26:29</sys_created_on>
+        <sys_id>882c6d0a04c193107f4402a833b19119</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:26:29</sys_updated_on>
+        <ui_id>33a0cbbc-9b66-4cf4-9473-7e92b51af460</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVTW/iMBD9K1HOECUEKHBbgZAqddtVu+qlW6KJPQFLTpy1nbYs4r/vJHEoaqtuK/WClkOE58N+73lmfLfzBfdn/hB5GE2jMYujOB6E4WAyjNJxnEYDHgNi5Pf8AnKkSI1MaU7rB5BVbdjt5hrBIk+igFVaY2H3e/JzYUoJ21sXRha2EZKT35/d3ff8EjTtaFH7s90L10chSUhRUuh1h+klRrst6zVXrMoJVyI644XLXDiPd74gDyXVcKKw5+OTxYIjAclAGuz5ORQcrNJbf2Z1RQYiza8KuT1EbERhW6I5PBnxh04ehnVchsSMOREOy8QJ1JqzBVi4oZ2ZrfRBLyUYmlYTjhlU0s6PbW3AVWmFKtoUC6nsspWs8uKyVcQ/bHB0H5UhEFjWPGvkLa3sZqMerzuQS1E0kjiKUjGQhxVYq0Va2RrOzkeJjcY5lKUo1kmp1YNokglKHqwlLYJMqkc604h1EQCrcQekKgRLsi8a8y1oUZP4TttQ8r7nm62ZSzDmmQppmPyuaiQtMUchaVRoJEiaSqiTmRal/UZHPaADvu+5ok9H71UYmz4X1NGez4X/lJiCJRotCJkYq5Kw/mpMhDEVvu6Am9rpnTvn55rhA1C7ZvjZlMDb0F0/vLJdHOd6l63DdcPoy7phckrd4GicfDv8qwnCwbtj9qiSmro3Rw1QaqG0sNtfVRjGfLASeUkkEkPDF1vb2WjVBVGjgFFFa58ryftsA6LwQILOvarW1YtDLydTvwlC78fAWwITUliBZkWUSY9G07VWVdnutNtlk/FwlEbjfhqn0B9GSP8gmvZxPE3PJuMIRnAWtC/EW+/SaZL43PT4wB1302MpUHLzxqV3owNzUs9i0hbBi/HhnN6tcx4e1C+bIdE4bH4nNEn+m3f1/i+aZg8oTgoAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=882c6d0a04c193107f4402a833b19119"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=802c2d0a04c193107f4402a833b191f0"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=802c2d0a04c193107f4402a833b191f0^sys_idNOT IN882c6d0a04c193107f4402a833b19115,042c6d0a04c193107f4402a833b19117"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">771c2d0a04c193107f4402a833b191b3</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Store Issue - Cold Chain Routing">802c2d0a04c193107f4402a833b191f0</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 15:26:29</sys_created_on>
+        <sys_id>882c6d0a04c193107f4402a833b19115</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:26:29</sys_updated_on>
+        <ui_id>e12c1b03-6e19-4392-9885-fc652a2280b1</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Vy27bMBD8lYJnQdAjNprcAgcBCqQN0AS5tKmwIimbKEWqfNhxDf17l3rZaVzUQXvooTdxuMudGS5XO6K9a7yz9/rSWrFU5OLTY0SEChh+74hg5IJUCVTpOU1pns3zLEmyt2dpOc/LNGM5cMhJRBTUHCOpVkw4oVXRARFZg/RhAz+ZsI2E7cMeoSshmeFD1QYM5jhuyMXup61TWUgoucTQxUjjzU2H/Jqf2zYBt84ItRzWN8MpdyOoDQus0iQi/MlxxTjyqUBaHpEaFAOnzXZCDAd2q+QeWAnlesE1PFnxHQtms1kIrDhKpIMb07IYnOrh6gocIBVPnTeTcVpQbntzGK/AS7c4xPqA2yZI7VMclHLM1tLX6kPvCJkOOLgYb5EEb4LSQH3QUd2t9ObjyPJaqM6VYVNqCnJagUPvSu8Cnx3hktd4UFFD06CjRWP0WnTJyKWOlxIXcSX1BouGLoyBBuIxGgvxNeJXHfwARgQV7/EYTO5plmAFLbqOxePQJk7aiNitXUiwdi8S3S2++UCxlzyIK3p/Qgo1onGXWHnNBx1tNDyAc5hVszSZHW+9s/mRBjvo/d1ugT3hOCvSmHqD7rm4RISuCuYNdO1YCxXcatvPPklynidfjmU5XqNyCI1QhDZDM8eMY+FoAH+eJEUtXNu+fI3/JMfXzYcTLunFfDh+ca8ZCtlvhkLoyBNnQpIk/4fCHw8FYYv+KQ/auuJ/cSY8hofd15y8psIitfuAvRv/nWFji80l6CG00eZrELXH2h8LzQR3hQcAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">f31c2d0a04c193107f4402a833b191b6</block>
+        <comment/>
+        <connected_to>e12c1b03-6e19-4392-9885-fc652a2280b1</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Store Issue - Cold Chain Routing">802c2d0a04c193107f4402a833b191f0</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>4</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 15:26:29</sys_created_on>
+        <sys_id>042c6d0a04c193107f4402a833b19117</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:26:29</sys_updated_on>
+        <ui_id>ddaddbe4-8dd7-4264-a7a5-5b4d661759bc</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=802c2d0a04c193107f4402a833b191f0"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=802c2d0a04c193107f4402a833b191f0"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_802c2d0a04c193107f4402a833b191f0</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 15:26:29</sys_created_on>
+        <sys_id>4c2c6d0a04c193107f4402a833b19100</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Retail Store Operations Command Centre" source="x_snc_retail_sto_0">7f03a77104c913107f4402a833b1915b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:26:29</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_802c2d0a04c193107f4402a833b191f0</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 15:26:29</sys_created_on>
+        <sys_id>c42c6d0a04c193107f4402a833b1910b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Retail Store Operations Command Centre" source="x_snc_retail_sto_0">7f03a77104c913107f4402a833b1915b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:26:29</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_802c2d0a04c193107f4402a833b191f0"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_802c2d0a04c193107f4402a833b191f0"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>755969c204c193107f4402a833b19187</sys_id>
+        <latest_snapshot>802c2d0a04c193107f4402a833b191f0</latest_snapshot>
+        <compiler_build>glide-australia-02-11-2026__patch3-hotfix1-06-18-2026_06-19-2026_0938.zip</compiler_build>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=755969c204c193107f4402a833b19187^sys_idNOT IN102c6d0a04c193107f4402a833b19143"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.OncePerRecord</binding_strategy>
+        <plan>{"@class":"com.snc.process_flow.engine.serialization.plan_data.ChunkingPlanData","chunk_data":{"table":"sys_flow_trigger_plan","id":"102c6d0a04c193107f4402a833b19143","name":"plan","plan_signature":null},"plan_data":"CHUNKING_PLAN"}</plan>
+        <plan_id>755969c204c193107f4402a833b19187</plan_id>
+        <snapshot>a28c6d4a04c193107f4402a833b191f8</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 15:26:30</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>102c6d0a04c193107f4402a833b19143</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:26:30</sys_updated_on>
+        <trigger display_value="">142c6d0a04c193107f4402a833b19141</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=755969c204c193107f4402a833b19187"/>
+</record_update>

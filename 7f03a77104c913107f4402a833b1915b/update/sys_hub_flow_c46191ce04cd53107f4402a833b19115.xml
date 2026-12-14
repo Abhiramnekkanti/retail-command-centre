@@ -1,0 +1,942 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=5887000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>store_issue__pos_amp_printer_routing</internal_name>
+        <label_cache>[{"name":"78906866-6a31-4b1e-ab25-406e266c77c5.Record","label":"2 - Look Up Record➛Group Record","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","usedInstances":{"576882f7-fcb4-451a-ae4f-c6140acd0410":["assignment_group"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"c6a6ca73-eaae-4a07-b95d-a50d871a231f.reason","label":"1 - Calculate POS Impact➛reason","reference_display":"reason","type":"string","base_type":"string","usedInstances":{"576882f7-fcb4-451a-ae4f-c6140acd0410":["priority_reason"],"65c09638-c59d-400f-ad1c-588141420725":["work_notes"]},"attributes":{"uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiType":"string","uiUniqueId":"b8be8473-6a43-45a0-b58d-7222c8c63c48"}},{"name":"c6a6ca73-eaae-4a07-b95d-a50d871a231f.impact_score","label":"1 - Calculate POS Impact➛impact_score","reference_display":"impact_score","type":"integer","base_type":"integer","usedInstances":{"576882f7-fcb4-451a-ae4f-c6140acd0410":["impact_score"]},"attributes":{"uiTypeLabel":"Integer","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"integer","uiUniqueId":"ed05f708-6a60-4ea9-9fd5-2383d5c2e69c"}},{"name":"c6a6ca73-eaae-4a07-b95d-a50d871a231f.priority","label":"1 - Calculate POS Impact➛priority","reference_display":"priority","type":"string","base_type":"string","usedInstances":{"576882f7-fcb4-451a-ae4f-c6140acd0410":["priority"],"0c27e7f2-9fd4-448e-801a-cbeca99599fe":["condition"]},"attributes":{"uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiType":"string","uiUniqueId":"bb538dee-66c3-410b-a1c1-7d6dab31c1c4"}},{"name":"Created_1.current.trading_window","label":"Trigger - Record Created➛Store Issue Record➛Trading window","reference":"","reference_display":"Trading window","type":"choice","base_type":"choice","parent_table_name":"x_snc_retail_sto_0_store_issue","column_name":"trading_window","choices":[{"label":"-- None --","used":false,"sequence":-1.0,"reference":false,"image":"","rawLabel":"-- None --","selected":false,"missing":false,"value":""},{"used":false,"sequence":-1.0,"label":"Closed","reference":false,"image":"","rawLabel":"Closed","selected":false,"missing":false,"value":"closed","parameters":{"name":"x_snc_retail_sto_0_store_issue","dependent_values":[""],"dependent_values_map":{"":"Closed"}}},{"used":false,"sequence":-1.0,"label":"Normal","reference":false,"image":"","rawLabel":"Normal","selected":false,"missing":false,"value":"normal","parameters":{"name":"x_snc_retail_sto_0_store_issue","dependent_values":[""],"dependent_values_map":{"":"Normal"}}},{"used":false,"sequence":-1.0,"label":"Peak","reference":false,"image":"","rawLabel":"Peak","selected":false,"missing":false,"value":"peak","parameters":{"name":"x_snc_retail_sto_0_store_issue","dependent_values":[""],"dependent_values_map":{"":"Peak"}}}],"usedInstances":{"c6a6ca73-eaae-4a07-b95d-a50d871a231f":["trading_window"]}},{"name":"Created_1.current.total_lanes","label":"Trigger - Record Created➛Store Issue Record➛Total lanes","reference":"","reference_display":"Total lanes","type":"integer","base_type":"integer","parent_table_name":"x_snc_retail_sto_0_store_issue","column_name":"total_lanes","usedInstances":{"c6a6ca73-eaae-4a07-b95d-a50d871a231f":["total_lanes"]}},{"name":"Created_1.current.lanes_down","label":"Trigger - Record Created➛Store Issue Record➛Lanes down","reference":"","reference_display":"Lanes down","type":"integer","base_type":"integer","parent_table_name":"x_snc_retail_sto_0_store_issue","column_name":"lanes_down","usedInstances":{"c6a6ca73-eaae-4a07-b95d-a50d871a231f":["lanes_down"]}},{"name":"Created_1.current.issue_category","label":"Trigger - Record Created➛Store Issue Record➛Issue category","reference":"","reference_display":"Issue category","type":"choice","base_type":"choice","parent_table_name":"x_snc_retail_sto_0_store_issue","column_name":"issue_category","choices":[{"label":"-- None --","used":false,"sequence":-1.0,"reference":false,"image":"","rawLabel":"-- None --","selected":false,"missing":false,"value":""},{"used":false,"sequence":-1.0,"label":"Cold Chain","reference":false,"image":"","rawLabel":"Cold Chain","selected":false,"missing":false,"value":"cold_chain","parameters":{"name":"x_snc_retail_sto_0_store_issue","dependent_values":[""],"dependent_values_map":{"":"Cold Chain"}}},{"used":false,"sequence":-1.0,"label":"Other","reference":false,"image":"","rawLabel":"Other","selected":false,"missing":false,"value":"other","parameters":{"name":"x_snc_retail_sto_0_store_issue","dependent_values":[""],"dependent_values_map":{"":"Other"}}},{"used":false,"sequence":-1.0,"label":"POS","reference":false,"image":"","rawLabel":"POS","selected":false,"missing":false,"value":"pos","parameters":{"name":"x_snc_retail_sto_0_store_issue","dependent_values":[""],"dependent_values_map":{"":"POS"}}},{"used":false,"sequence":-1.0,"label":"Printer","reference":false,"image":"","rawLabel":"Printer","selected":false,"missing":false,"value":"printer","parameters":{"name":"x_snc_retail_sto_0_store_issue","dependent_values":[""],"dependent_values_map":{"":"Printer"}}}],"usedInstances":{"c6a6ca73-eaae-4a07-b95d-a50d871a231f":["issue_category"]}},{"name":"Created_1.current","label":"Trigger - Record Created➛Store Issue Record","reference":"x_snc_retail_sto_0_store_issue","reference_display":"Store Issue","type":"reference","base_type":"reference","usedInstances":{"576882f7-fcb4-451a-ae4f-c6140acd0410":["record"],"65c09638-c59d-400f-ad1c-588141420725":["record"]},"attributes":{}}]</label_cache>
+        <master_snapshot>ca1dd9ca044193107f4402a833b1910e</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Store Issue - POS &amp; Printer Routing</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>c2d7690204c193107f4402a833b1913f</remote_trigger_id>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 13:29:37</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>c46191ce04cd53107f4402a833b19115</sys_id>
+        <sys_mod_count>28</sys_mod_count>
+        <sys_name>Store Issue - POS &amp; Printer Routing</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Retail Store Operations Command Centre" source="x_snc_retail_sto_0">7f03a77104c913107f4402a833b1915b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_update_name>sys_hub_flow_c46191ce04cd53107f4402a833b19115</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:07:48</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>dad7690204c193107f4402a833b19198</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=c46191ce04cd53107f4402a833b19115"/>
+    <sys_variable_value action="delete_multiple" query="document_key=c46191ce04cd53107f4402a833b19115"/>
+    <sys_flow_record_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="x_snc_retail_sto_0_store_issue">issue_category=pos^ORissue_category=printer^ORissue_category=other<item display_value="POS" endquery="false" field="issue_category" goto="false" newquery="false" operator="=" or="false" value="pos"/>
+            <item display_value="Printer" endquery="false" field="issue_category" goto="false" newquery="false" operator="=" or="true" value="printer"/>
+            <item display_value="Other" endquery="false" field="issue_category" goto="false" newquery="false" operator="=" or="true" value="other"/>
+        </condition>
+        <name/>
+        <on_delete>false</on_delete>
+        <on_insert>true</on_insert>
+        <on_update>false</on_update>
+        <published_version/>
+        <run_flow_in>background</run_flow_in>
+        <run_on_extended>false</run_on_extended>
+        <run_when_setting>both</run_when_setting>
+        <run_when_user_list/>
+        <run_when_user_setting>any</run_when_user_setting>
+        <sys_class_name>sys_flow_record_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 15:07:46</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>c2d7690204c193107f4402a833b1913f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:07:46</sys_updated_on>
+        <table>x_snc_retail_sto_0_store_issue</table>
+        <trigger_definition/>
+    </sys_flow_record_trigger>
+    <sys_trigger_runner_mapping action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <data>{"run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any","run_on_extended":"false"}</data>
+        <identifier>c46191ce04cd53107f4402a833b19115</identifier>
+        <identifier_type>flow</identifier_type>
+        <runner>FDTriggerRunner</runner>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 15:07:46</sys_created_on>
+        <sys_id>c6d7690204c193107f4402a833b19140</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:07:46</sys_updated_on>
+        <trigger display_value="">c2d7690204c193107f4402a833b1913f</trigger>
+    </sys_trigger_runner_mapping>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=c46191ce04cd53107f4402a833b19115^sys_idNOT INc6d7690204c193107f4402a833b19140"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=c46191ce04cd53107f4402a833b19115"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=c46191ce04cd53107f4402a833b19115^sys_idNOT IN88611586040193107f4402a833b191d9"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>c46191ce04cd53107f4402a833b19115</id>
+        <name>Store Issue - POS &amp; Printer Routing</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 13:29:37</sys_created_on>
+        <sys_id>88611586040193107f4402a833b191d9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 13:29:37</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=88611586040193107f4402a833b191d9"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=c46191ce04cd53107f4402a833b19115^sys_idNOT IN0a711986040193107f4402a833b19120,56711986040193107f4402a833b1918b"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Store Issue - POS &amp; Printer Routing">c46191ce04cd53107f4402a833b19115</model>
+        <model_id>c46191ce04cd53107f4402a833b19115</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_c46191ce04cd53107f4402a833b19115</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 13:30:02</sys_created_on>
+        <sys_id>0a711986040193107f4402a833b19120</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 14:20:47</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=0a711986040193107f4402a833b19120"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Store Issue - POS &amp; Printer Routing">c46191ce04cd53107f4402a833b19115</model>
+        <model_id>c46191ce04cd53107f4402a833b19115</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_c46191ce04cd53107f4402a833b19115</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 13:30:02</sys_created_on>
+        <sys_id>56711986040193107f4402a833b1918b</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 14:20:47</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=56711986040193107f4402a833b1918b"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=c46191ce04cd53107f4402a833b19115"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=c46191ce04cd53107f4402a833b19115"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=c46191ce04cd53107f4402a833b19115^sys_idNOT IN6d715586040193107f4402a833b19146"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Store Issue - POS &amp; Printer Routing">c46191ce04cd53107f4402a833b19115</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 13:30:00</sys_created_on>
+        <sys_id>6d715586040193107f4402a833b19146</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:07:44</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VYXW/iOBT9K1GediVGygeU0rfZtqOtNDuVgNl96HYjJ7YhWmMzsZOWHfW/73U+IOSDQgkz9AUJ29jnHp977jUP302GfMLMK3OKfEbMnhlyRSKO2HS1JDCs9LDH0ULPLRDHSIloZV6pKCY9k0ZiMSWLJUMKFlPEJAyKCJPIvLJ7ZoJYTCYreYdhJ/h9uk2+p5lPw/dnT/LAi4hCIfOkEp6lPyPihVLGeiEOJRyx+jNfP9GTxl0+GcxDhiPCzauHx565RBEcojSA75WpUKMIaIBGDrEC13Ydx7Kcy77tX7i+7WAXEcuCDauMVFCrBmI2IZNnRTgmeM1GjbOIIHzP2Wq9Yg6UZ/ws0LMM/4PdLy29jhLAHpBsbv3Vy9nIhoO5CANyv1Sh4NlIhjObFCxe8C8Zfs0joShmquARRmIJ+5GlhqxB5IjoZC6exsWBn0KeRpdPMhEgtv6GlIpCP1ZEasJpyIB6L+NGijhK0Y9vr+/HN95fH6fXv9+OvfHtZDq+u57e3pgvaVzet1jvmCHMsXhZOC/ry/8UEqYvkMcLH9D0TBlE4VJ9DFSYFNp76W30fC04DlNWapoOiim5reki+l2itqxWWQelEwtppwr2AthpBkf8HVuWi5dC/nM/bpyJUqQts0LN08APE/zFBUKYoBbB+7Qk+DJlDTGpBvbKtOySfj6yj/b7lvWT1J972lvFvxCYsJvNdiZMzmaQDiFfxkqz9YS4kh4YHMLYK/GolwKm17Ihi62eEq8nQxRz2MJb31A9JVIi14x+DiUE8AAJPSHf4uwaPoC70YK89ARYTj/nJ4xjbgi4WfgwgjgC7pRROCa9W6BZTjlsyEigSiqhX2X52x8g/ZDPSkG0YUg5q0FYnw7iM4qAMyjySCyPXbpF/UqSCreVqndw5ts2pT6hjjXUeW9brk9ta2gNEMWuZQVOKfPrYFpRqopgTuIAh+W/TKXK9lBileIcvFXOlb1klGxrsCBBSyS3metuoNkdQXM0tIpdugf55VqW2fDNtjp3hdZxk4FwguAXeF/b1Av28EfKxBNY9fHe6KPg31kkYo6r7qSPMEJubFYYv+R0/no6n6TQLe/Gs73inBxycymFrBFfdeCNLrX9EekTCyzRBTf0B6ORHyCH0uHFkDh2xRs3MBqxvQtPfEV8SZN62/yxUThJk94OcMYjANZc8mCAx/tjLsxGd8zm3ocPPs0J9wBq5DHtdDU7nLEQk2Ku22yvHZ1s8vvYjKeXo2BgD4fBEN5AkPG0T3xk950BGg0v3MtBJeNrUHbBVA3M/JCXkVzJFEiLG3yV+YPxnP4jOKVsJVFKl6OjaziHpjfdAmVnlgqnviUj9RgRGV8E/3C3WWdMCNTD9LV8omK+Dyh97cYPReULNa81F4DkNxjfQqJb1hbOzu51VlFUsh3r0a8z0r8cjKjb7Ed01ORHGzDtMM++F9kzf5LWTGxqSvbVf9KYRq1dxBskXJFJub3Y0f90RYrdOSnO6Uhxj+65ilxsfZK+Bew7qndpE9Jh0dMQiCdo2ctvhAETBpxphNTI/9Mk2PBXhpoTYJhBrw3nGxrMsSa+o8bUka31/VNxZb19rfTBsJG3ZudX1Sq66fZtTfAQDQZuS6c9qr6tmwC9gvfsa9zBOZM0peDOQnfYvtU9G0tdSbLbitiziHUadXMlOy7qxlr2WtTHV6ld/ww0oDjT+vP4PzMfaZUtIAAA</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=c46191ce04cd53107f4402a833b19115^sys_idNOT IN669bdd0a044193107f4402a833b19137,2e7c558a044193107f4402a833b19127,33da59c6044193107f4402a833b19100,c94b150a044193107f4402a833b191af"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Store Issue - POS &amp; Printer Routing">c46191ce04cd53107f4402a833b19115</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 14:14:18</sys_created_on>
+        <sys_id>669bdd0a044193107f4402a833b19137</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:08:24</sys_updated_on>
+        <ui_id>576882f7-fcb4-451a-ae4f-c6140acd0410</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1W207jQAz9lSrPTZRLm17eVlRISCxIsOKFZSNnxi0jTS47MwG6Uf99nWTSRoCASryg3T5UGtvHc3xiO7mtHcGdpTNB7geLIGZREEWh74fzSZDGURqEPALEwBk7OWRIkQpZoTidH0BWjaGuTxSCQZ4EHquUwtzsduTnQpcStjc2jCzsXkhOfmd5ezd2SlCU0aBylvUz10cpSUhRUuhVz+k5R7MtmzMvWJURr0T0xnOLXFnP6GxFHgI1dAJ/7OCTwZwjEVmD1Dh2Msg5mEJtnaVRFRmoaH6Zy+0+4l7kpis0gyct/tDNE7+JWyNVxqwI+2NiBerM6xUYuKbMzFRqr1chGOpOE45rqKQ5Gdq6gMvSiCLvIAZS2aMLWWX5RaeIs08weB6VJhJYNnU2zLuy1tf3xeNVT/JU5K0ktkRZMJD7ExijRFqZhk7toMRW4wzKUuSbpFTFg2jBRCXzNpIO3loWj3SnFpvcA9bw9khV8E7JvmrNN6BEU8R3SkPg3djRW30iQetDKaRh8rtqmHSF2RKSVoVWgqTthAbMlCjNN7rqAS3x3dg2fTp9q8PY4tBQg5yHxn9KdM4ShQaETLQpEr/5V5gIrSt8OQHXjXN0Zp3HDcMHqPbD8KNtgdep23l4YTsfYkcXncNOw/TTpmH+labBlvHlx+G9IfDDN9fsoJPavteDASiVKJQw25+V70e8rlkMMYNZ5CIAuhPwZ266mHIXpj6fzwIIo2Dt9aDd7pfISio60bSs8agcQyDl6VPSLIIu8qNSdRBKQoqS3O0j26iiKvsss/nCj+dx7MYQBe4kDdCFNJy6Ez/GMI7ZbMamXvcCoiza0Juwg4YvN8B/wd4T7Lit+IHe7bfiqUDJ9SvN3K9EzOhJGUy65n62Fq1zdGOd+w+FT9uNQey3vy+0If+Z74W7v1M6VjwmCwAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=669bdd0a044193107f4402a833b19137"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Store Issue - POS &amp; Printer Routing">c46191ce04cd53107f4402a833b19115</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>0c27e7f2-9fd4-448e-801a-cbeca99599fe</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 14:18:07</sys_created_on>
+        <sys_id>2e7c558a044193107f4402a833b19127</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:08:24</sys_updated_on>
+        <ui_id>65c09638-c59d-400f-ad1c-588141420725</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVXU/bMBT9K1Ge2yhp2gJ9Q3RISHxMBfHCUHRr3xRrjp3ZDtBF/e+7SZxSAWIgoUloeYjk+2Gfc3JPfFOHgoezcIw8Tg6SKUuTNB3F8Wh/nCyn6TIZ8RQQk3AQKiiQKg0ybTit70FWTaCujwyCQ54lEauMQeU2G8pzYUsJ62tfRhF2JySnfDi7uR2EJRja0aEJZ/Wz1HshSViipNJFj+k5RrcumzXXrCoIVyb64KnvnPtMcDKnDDU1cJJ4EOKjQ8WRgOQgLQ7CAhQHp806nDlTUYBI8wsl19uKO6FcR7SARyt+08njuKnLkZgxL8J2mXmBunA+BweXtDNzldnqpQVD22nCMYdKuqPdWFdwUTqhVdfiYCn7bi2rQp13ioTbDXa+R2UJBJYNzwZ5Ryu/vNMPix7ksVCtJJ6i1AzkdgXOGbGsXAOnDlFiq3EBZSnUKiuNvhdtM0EpopWkRZRL/UBnWrFSEbAGd0SqQnRM8XkbvgYjGhJntA01bwahXdsjCdY+USENs19Vg6Qj5ilkrQqtBFk7CU0zM6J0h3TUPXrgm4Ef+uXkrQljB08DtbPn0+A/ZlaxzKADITPrdBY3b4OZsLbClw64bJLBiU9+zAzvgNqb4aodgdehez+8iJ3u9gbnXcK7YfJpbtj/Sm7wNL68Hf5mgnj05m92Z5Laubc7BnjQ5memNBH+UcVxyr8nweHpt8VVYJs/qtPBAldECWRwBgpWaGZ1zaYwZbCXDhEAh2OI94bLgwkfwiTm+3sJjNIkj2iYrFav3SL/4siPOfMd+vXOPBYouX1F0N6WWBBXh1kn8DNr+mRw7ZPby+rT/JlM4/b5Qi79X+6sPkigN5vbP46P2na2CQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=2e7c558a044193107f4402a833b19127"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Calculate POS Impact">d6f0d146040193107f4402a833b191fb</action_type>
+        <action_type_parent display_value="Calculate POS Impact">1d4ec9ce04cd53107f4402a833b191aa</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>d6f0d146040193107f4402a833b191fb</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Store Issue - POS &amp; Printer Routing">c46191ce04cd53107f4402a833b19115</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 14:11:06</sys_created_on>
+        <sys_id>33da59c6044193107f4402a833b19100</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:08:24</sys_updated_on>
+        <ui_id>c6a6ca73-eaae-4a07-b95d-a50d871a231f</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1WXU/bMBT9L3luKqd20oS3CYSEtA1pbLwgFN34o7XkJiFxKF3Ff991k/SDFUol2APjJZKP77XPOblH8s3S08I78USkSBCyiDASJDQgY8UYGUFMaRYkQRB7Ay+HmcRKXdeNTDlYOSmqBeL3YBq3sVyeVhJhkQZD3lSVzO1wt/jxEcuFrksDi+vjuvhUG4Gb3snN7cAroUIyVlbeyfLJ1mvVGMik2SfnOZl2UTq8tpXOJ936a3fIVQ8WlXCkgoEnH6zMhUQ2CkwtB94McgHWndUjqFtc5mYDTHVu8TTPFT/U+jfeFxNCXKWSqJDLdne9TDszW1idgQWk0nDbVF0pnxaay7r1RkgFjbGn21hbcFlaXeRti4XM9N2FaWb599YRb31A/+8QaWokIUsn1XHvhKiraTH/0bM81/nKlW7TFBzMegUWvcsa6/gsvUb/fGJzi/xltDRyhjemMyhLRNKyKu716hYkPRtODC6GyhRzZFfrST4E7hQO8RfA8BzxsxV8DZV2cr/hMdjsrvuV67tGXrgxgjiUELKRH2Ui85mQ4AMRoU9xvqSggSJh4D0OvHpRnxqo641R+IfSu8bJbG3rDEpbj10Lr3RpvyCpe9l58TjosyhfnF65GVIDuaxTUczzAzncFO7L4PH5Osywz9cOxX20u1zh6MvJ6hdsB+tijXbJGr1Zsth/mauNzbvB2hj9T5IVURKxZBT640yGPiMZ9ZMwyvwIWJYoAZzF7B2SlcBLc0vFZkRtYcGkq0E9EK2tyjfJ1is49tnaJbmX+XHpop/p+gjpYkmgOBlRDJYKfExUjOmiyg8pC7gKQ5pk4Xuk68VXF6NbM1qBcOrn6HExPxSwneLXviH3dB2Zw8Nq1jl8Kuc5mce8IdnnG/IjvCGjJEuycQj+SIUYyDElfpzE+ImVkFwxwjh5wyze/gGZhOui0Q0AAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=33da59c6044193107f4402a833b19100"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Record">9d09f99587003300663ca1bb36cb0ba3</action_type>
+        <action_type_parent display_value="Look Up Record">b93f42810b30030085c083eb37673a63</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>9d09f99587003300663ca1bb36cb0ba3</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Store Issue - POS &amp; Printer Routing">c46191ce04cd53107f4402a833b19115</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 14:12:50</sys_created_on>
+        <sys_id>c94b150a044193107f4402a833b191af</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:08:24</sys_updated_on>
+        <ui_id>78906866-6a31-4b1e-ab25-406e266c77c5</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VY227bOBD9FUHPjlfyTXbeigReBOg2QOPtS7cgKJGyiaVJlaSSOkH+fYciZQu+C3WABPvImSF5ZuacEe3vLyEj4XVIJtEkn0yG4ySK+v0oGo36GY7TtD/K0ijFg7ATCrykEGlwyiksHzEv7VqvNCo1VWiuZFmAgzBdcLz65v1/enO2YJwoKsLr7z86YYEVHGeoCq9ftlzn4uE4pRxCZx7QFj6zKtZLVPmc7XNzW/DFOaQiFkrUCekvQwWhgCHHXNNOuMSCYCPVam1RFJN7wTeGBRMGTgxt8C/NnuHecWTjcgpZZdT51kvkK+TM+S02+MGoMjOl8qHZQrKMalcPQnNccnPTtLmA+8IwKdwWl7bbLXm5FF9cOcL1AXVDwAL9QoQWNlGL3KeRPyzk09ca5ZSJqibeyWWG+XqFjVEsLY3F8xJSTpdwEFriomBijgolH1m1GbAsu3MOi27O5RNcqtlcdHFmgXehrrg7BfttZf6GFbNZ/AXHwGYAxDgwBLkWalmqqpSPKOOlrhwKC+3OCl87lok3HGu9yRxKjn6WFrerg88YuaLZLZlihfkERzxSn9xrp5bE8CgFJxvKZVIQZlHohi6s758StpK7WfBQFoVUZlcdB6JaiuU00losN02o++B72ezYPu87wMsmvphsBlH0kYQDl78/3bRXgivBCTnE5CjJyIZPGjiMXC0betjlfmuenwGh5vm9ZWaQrg6h8jTPGeVk39dhah1bX4fe//Pr8C5JDoAIct1jgjNRfeoB6Fuxf3iUemm8xbOKXo03krVhne1qAAdGBs+tlXAGnFoJD3B3MHN49kCs531Fme1ZXxu9APoXE0C/dxkBvKzTXBdyT83r153tZh3/bOPxdjxQsLEhft0nsFZ3xm3v7L3uCrjfSsFNsjnP7QHOXfgZeECRnbccAQvY6u9DTr/oiZE5NZvb6ygizRPm/+7ze8ahulFVem/wpIyP/qpJG09KlqMldI4V8PJVNANyaIQVRbksBUH+zbshku1kzpQ2Pnh30HyloB8RSBBmYBY0qKKDdXTLD/HpPOpS3uVBnYi/TQeQSFAlEqwTaZd2m6E1uODj9NJDa4oZr7oBP2eKRjupUlIdGFwnGnmEEWdOtTNBxRcF9ftjb58E9o6/E1g/xG/jy4+mjOJ00MOjpB/HURRHJInGSRKPR2k+wskg32gUIS0ymKZwcg5UgeNRTY26z9Hu/HEjte2gOQNVTcFbKewP6V5iAgsL+hvUsE4D9wMllZJTLLYmygy+E39MPX7P1+G7myof4p+iks22K+1Me2v9Vu+Gkv0t2M+S3lmKjWnUG8ckuxoncXI1yMnoakLw8ApP0mHSJzQb5Jd8Cvz4D97d9cVyFQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=c94b150a044193107f4402a833b191af"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=c46191ce04cd53107f4402a833b19115"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=c46191ce04cd53107f4402a833b19115^sys_idNOT IN4b3c5d4a044193107f4402a833b191f8"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">b11d99ca044193107f4402a833b191e4</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Store Issue - POS &amp; Printer Routing">c46191ce04cd53107f4402a833b19115</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>4</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 14:17:03</sys_created_on>
+        <sys_id>4b3c5d4a044193107f4402a833b191f8</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:07:44</sys_updated_on>
+        <ui_id>0c27e7f2-9fd4-448e-801a-cbeca99599fe</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1UXW/TMBT9KyjPaeQkTbv2bQJNQgImsWkvMEU3ttNaOLaxnXal6n/nOh9ttXUCAY+8xef63nvO8VH2kW69ab2719fOiZWKll8e40iogOH3PlLQ8GgZUa2Y8EKrsgPiaAOyDQX8ZMIZCbuHE0LXQjLLh2kGLPZ4bqPl/lnJ7wwvJVRcYuOdt0KtsF0wPNUE6nRBU5pnszwjJLuaptUsr9KM5cAhx3tj49uR3JsPHRK/yjrsQ9yNm7RlgVZK4og/ea4Yx9U1SMfjqAHFwGu7OyKWA7tV8gSshfK94gaenPiBs7OiCBdrjhrpYMfxWA5WjS5pQfmtCQR7xEMlRwu1bBv1qdcRTOY1tNKfmdw6nMdNIB1YDJTqu7Xefh4X3gjVCRyKUlOQxxN4tKFqPXfhYbjkDQ4qGzAGzSmN1RvRNSOXJllJPCS11FtcGpKSAA3EE/QIkhvE33XwA1gRVHzEMdjc06zACVp2qcJx3qKEQ2dL+b0NhHqBg5SydwMvOGqF8de4Z8MH1of4ZSTP0rjf0xnMKMzzCQfgkymQ+aRaFGwCBWFX8xSyPK0TY4W2wu8Oh68tITlLX6b4Lyb9i/QvoKiLlBSX0z+dXUr/hdy/HvnsF5EPj/SbiSeE/I/8eeSFK/voDtq65X+c+McQ736D63PDOBUOidwH7P34rw6FHQZA0HNoq+23IOGEHX4C/nidBvUFAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=c46191ce04cd53107f4402a833b19115"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=c46191ce04cd53107f4402a833b19115"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_c46191ce04cd53107f4402a833b19115</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 13:30:02</sys_created_on>
+        <sys_id>1a711986040193107f4402a833b1917a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Retail Store Operations Command Centre" source="x_snc_retail_sto_0">7f03a77104c913107f4402a833b1915b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 13:30:02</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_c46191ce04cd53107f4402a833b19115</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 13:30:02</sys_created_on>
+        <sys_id>9e711986040193107f4402a833b19190</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Retail Store Operations Command Centre" source="x_snc_retail_sto_0">7f03a77104c913107f4402a833b1915b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 13:30:02</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_c46191ce04cd53107f4402a833b19115"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_c46191ce04cd53107f4402a833b19115"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>store_issue__pos_amp_printer_routing</internal_name>
+        <label_cache>[{"name":"78906866-6a31-4b1e-ab25-406e266c77c5.Record","label":"2 - Look Up Record➛Group Record","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","usedInstances":{"576882f7-fcb4-451a-ae4f-c6140acd0410":["assignment_group"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"c6a6ca73-eaae-4a07-b95d-a50d871a231f.reason","label":"1 - Calculate POS Impact➛reason","reference_display":"reason","type":"string","base_type":"string","usedInstances":{"576882f7-fcb4-451a-ae4f-c6140acd0410":["priority_reason"],"65c09638-c59d-400f-ad1c-588141420725":["work_notes"]},"attributes":{"uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiType":"string","uiUniqueId":"b8be8473-6a43-45a0-b58d-7222c8c63c48"}},{"name":"c6a6ca73-eaae-4a07-b95d-a50d871a231f.impact_score","label":"1 - Calculate POS Impact➛impact_score","reference_display":"impact_score","type":"integer","base_type":"integer","usedInstances":{"576882f7-fcb4-451a-ae4f-c6140acd0410":["impact_score"]},"attributes":{"uiTypeLabel":"Integer","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"integer","uiUniqueId":"ed05f708-6a60-4ea9-9fd5-2383d5c2e69c"}},{"name":"c6a6ca73-eaae-4a07-b95d-a50d871a231f.priority","label":"1 - Calculate POS Impact➛priority","reference_display":"priority","type":"string","base_type":"string","usedInstances":{"576882f7-fcb4-451a-ae4f-c6140acd0410":["priority"],"0c27e7f2-9fd4-448e-801a-cbeca99599fe":["condition"]},"attributes":{"uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiType":"string","uiUniqueId":"bb538dee-66c3-410b-a1c1-7d6dab31c1c4"}},{"name":"Created_1.current.trading_window","label":"Trigger - Record Created➛Store Issue Record➛Trading window","reference":"","reference_display":"Trading window","type":"choice","base_type":"choice","parent_table_name":"x_snc_retail_sto_0_store_issue","column_name":"trading_window","choices":[{"label":"-- None --","used":false,"sequence":-1.0,"reference":false,"image":"","rawLabel":"-- None --","selected":false,"missing":false,"value":""},{"used":false,"sequence":-1.0,"label":"Closed","reference":false,"image":"","rawLabel":"Closed","selected":false,"missing":false,"value":"closed","parameters":{"name":"x_snc_retail_sto_0_store_issue","dependent_values":[""],"dependent_values_map":{"":"Closed"}}},{"used":false,"sequence":-1.0,"label":"Normal","reference":false,"image":"","rawLabel":"Normal","selected":false,"missing":false,"value":"normal","parameters":{"name":"x_snc_retail_sto_0_store_issue","dependent_values":[""],"dependent_values_map":{"":"Normal"}}},{"used":false,"sequence":-1.0,"label":"Peak","reference":false,"image":"","rawLabel":"Peak","selected":false,"missing":false,"value":"peak","parameters":{"name":"x_snc_retail_sto_0_store_issue","dependent_values":[""],"dependent_values_map":{"":"Peak"}}}],"usedInstances":{"c6a6ca73-eaae-4a07-b95d-a50d871a231f":["trading_window"]}},{"name":"Created_1.current.total_lanes","label":"Trigger - Record Created➛Store Issue Record➛Total lanes","reference":"","reference_display":"Total lanes","type":"integer","base_type":"integer","parent_table_name":"x_snc_retail_sto_0_store_issue","column_name":"total_lanes","usedInstances":{"c6a6ca73-eaae-4a07-b95d-a50d871a231f":["total_lanes"]}},{"name":"Created_1.current.lanes_down","label":"Trigger - Record Created➛Store Issue Record➛Lanes down","reference":"","reference_display":"Lanes down","type":"integer","base_type":"integer","parent_table_name":"x_snc_retail_sto_0_store_issue","column_name":"lanes_down","usedInstances":{"c6a6ca73-eaae-4a07-b95d-a50d871a231f":["lanes_down"]}},{"name":"Created_1.current.issue_category","label":"Trigger - Record Created➛Store Issue Record➛Issue category","reference":"","reference_display":"Issue category","type":"choice","base_type":"choice","parent_table_name":"x_snc_retail_sto_0_store_issue","column_name":"issue_category","choices":[{"label":"-- None --","used":false,"sequence":-1.0,"reference":false,"image":"","rawLabel":"-- None --","selected":false,"missing":false,"value":""},{"used":false,"sequence":-1.0,"label":"Cold Chain","reference":false,"image":"","rawLabel":"Cold Chain","selected":false,"missing":false,"value":"cold_chain","parameters":{"name":"x_snc_retail_sto_0_store_issue","dependent_values":[""],"dependent_values_map":{"":"Cold Chain"}}},{"used":false,"sequence":-1.0,"label":"Other","reference":false,"image":"","rawLabel":"Other","selected":false,"missing":false,"value":"other","parameters":{"name":"x_snc_retail_sto_0_store_issue","dependent_values":[""],"dependent_values_map":{"":"Other"}}},{"used":false,"sequence":-1.0,"label":"POS","reference":false,"image":"","rawLabel":"POS","selected":false,"missing":false,"value":"pos","parameters":{"name":"x_snc_retail_sto_0_store_issue","dependent_values":[""],"dependent_values_map":{"":"POS"}}},{"used":false,"sequence":-1.0,"label":"Printer","reference":false,"image":"","rawLabel":"Printer","selected":false,"missing":false,"value":"printer","parameters":{"name":"x_snc_retail_sto_0_store_issue","dependent_values":[""],"dependent_values_map":{"":"Printer"}}}],"usedInstances":{"c6a6ca73-eaae-4a07-b95d-a50d871a231f":["issue_category"]}},{"name":"Created_1.current","label":"Trigger - Record Created➛Store Issue Record","reference":"x_snc_retail_sto_0_store_issue","reference_display":"Store Issue","type":"reference","base_type":"reference","usedInstances":{"576882f7-fcb4-451a-ae4f-c6140acd0410":["record"],"65c09638-c59d-400f-ad1c-588141420725":["record"]},"attributes":{}}]</label_cache>
+        <master>true</master>
+        <name>Store Issue - POS &amp; Printer Routing</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Store Issue - POS &amp; Printer Routing">c46191ce04cd53107f4402a833b19115</parent_flow>
+        <remote_trigger_id/>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 14:20:48</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>ca1dd9ca044193107f4402a833b1910e</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:07:46</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=ca1dd9ca044193107f4402a833b1910e"/>
+    <sys_variable_value action="delete_multiple" query="document_key=ca1dd9ca044193107f4402a833b1910e"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=ca1dd9ca044193107f4402a833b1910e"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=ca1dd9ca044193107f4402a833b1910e^sys_idNOT INc61dd9ca044193107f4402a833b19110"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>ca1dd9ca044193107f4402a833b1910e</id>
+        <name>Store Issue - POS &amp; Printer Routing</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 14:20:48</sys_created_on>
+        <sys_id>c61dd9ca044193107f4402a833b19110</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 14:20:48</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=c61dd9ca044193107f4402a833b19110"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=ca1dd9ca044193107f4402a833b1910e^sys_idNOT IN021dd9ca044193107f4402a833b19132,0e1dd9ca044193107f4402a833b19111"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Store Issue - POS &amp; Printer Routing">ca1dd9ca044193107f4402a833b1910e</model>
+        <model_id>ca1dd9ca044193107f4402a833b1910e</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_ca1dd9ca044193107f4402a833b1910e</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 14:20:49</sys_created_on>
+        <sys_id>021dd9ca044193107f4402a833b19132</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:07:46</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=021dd9ca044193107f4402a833b19132"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Store Issue - POS &amp; Printer Routing">ca1dd9ca044193107f4402a833b1910e</model>
+        <model_id>ca1dd9ca044193107f4402a833b1910e</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_ca1dd9ca044193107f4402a833b1910e</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 14:20:48</sys_created_on>
+        <sys_id>0e1dd9ca044193107f4402a833b19111</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:07:45</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=0e1dd9ca044193107f4402a833b19111"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=ca1dd9ca044193107f4402a833b1910e"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=ca1dd9ca044193107f4402a833b1910e"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=ca1dd9ca044193107f4402a833b1910e^sys_idNOT IN0e1dd9ca044193107f4402a833b19147"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Store Issue - POS &amp; Printer Routing">ca1dd9ca044193107f4402a833b1910e</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 14:20:49</sys_created_on>
+        <sys_id>0e1dd9ca044193107f4402a833b19147</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:07:45</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VYXW/iOBT9K1GediVGygeU0rfZtqOtNDuVgNl96HYjJ7YhWmMzsZOWHfW/73U+IOSDQgkz9AUJ29jnHp977jUP302GfMLMK3OKfEbMnhlyRSKO2HS1JDCs9LDH0ULPLRDHSIloZV6pKCY9k0ZiMSWLJUMKFlPEJAyKCJPIvLJ7ZoJYTCYreYdhJ/h9uk2+p5lPw/dnT/LAi4hCIfOkEp6lPyPihVLGeiEOJRyx+jNfP9GTxl0+GcxDhiPCzauHx565RBEcojSA75WpUKMIaIBGDrEC13Ydx7Kcy77tX7i+7WAXEcuCDauMVFCrBmI2IZNnRTgmeM1GjbOIIHzP2Wq9Yg6UZ/ws0LMM/4PdLy29jhLAHpBsbv3Vy9nIhoO5CANyv1Sh4NlIhjObFCxe8C8Zfs0joShmquARRmIJ+5GlhqxB5IjoZC6exsWBn0KeRpdPMhEgtv6GlIpCP1ZEasJpyIB6L+NGijhK0Y9vr+/HN95fH6fXv9+OvfHtZDq+u57e3pgvaVzet1jvmCHMsXhZOC/ry/8UEqYvkMcLH9D0TBlE4VJ9DFSYFNp76W30fC04DlNWapoOiim5reki+l2itqxWWQelEwtppwr2AthpBkf8HVuWi5dC/nM/bpyJUqQts0LN08APE/zFBUKYoBbB+7Qk+DJlDTGpBvbKtOySfj6yj/b7lvWT1J972lvFvxCYsJvNdiZMzmaQDiFfxkqz9YS4kh4YHMLYK/GolwKm17Ihi62eEq8nQxRz2MJb31A9JVIi14x+DiUE8AAJPSHf4uwaPoC70YK89ARYTj/nJ4xjbgi4WfgwgjgC7pRROCa9W6BZTjlsyEigSiqhX2X52x8g/ZDPSkG0YUg5q0FYnw7iM4qAMyjySCyPXbpF/UqSCreVqndw5ts2pT6hjjXUeW9brk9ta2gNEMWuZQVOKfPrYFpRqopgTuIAh+W/TKXK9lBileIcvFXOlb1klGxrsCBBSyS3metuoNkdQXM0tIpdugf55VqW2fDNtjp3hdZxk4FwguAXeF/b1Av28EfKxBNY9fHe6KPg31kkYo6r7qSPMEJubFYYv+R0/no6n6TQLe/Gs73inBxycymFrBFfdeCNLrX9EekTCyzRBTf0B6ORHyCH0uHFkDh2xRs3MBqxvQtPfEV8SZN62/yxUThJk94OcMYjANZc8mCAx/tjLsxGd8zm3ocPPs0J9wBq5DHtdDU7nLEQk2Ku22yvHZ1s8vvYjKeXo2BgD4fBEN5AkPG0T3xk950BGg0v3MtBJeNrUHbBVA3M/JCXkVzJFEiLG3yV+YPxnP4jOKVsJVFKl6OjaziHpjfdAmVnlgqnviUj9RgRGV8E/3C3WWdMCNTD9LV8omK+Dyh97cYPReULNa81F4DkNxjfQqJb1hbOzu51VlFUsh3r0a8z0r8cjKjb7Ed01ORHGzDtMM++F9kzf5LWTGxqSvbVf9KYRq1dxBskXJFJub3Y0f90RYrdOSnO6Uhxj+65ilxsfZK+Bew7qndpE9Jh0dMQiCdo2ctvhAETBpxphNTI/9Mk2PBXhpoTYJhBrw3nGxrMsSa+o8bUka31/VNxZb19rfTBsJG3ZudX1Sq66fZtTfAQDQZuS6c9qr6tmwC9gvfsa9zBOZM0peDOQnfYvtU9G0tdSbLbitiziHUadXMlOy7qxlr2WtTHV6ld/ww0oDjT+vP4PzMfaZUtIAAA</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=ca1dd9ca044193107f4402a833b1910e^sys_idNOT INc21dd9ca044193107f4402a833b19144,421dd9ca044193107f4402a833b19145,ce1dd9ca044193107f4402a833b19145,861dd9ca044193107f4402a833b19146"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Calculate POS Impact">d6f0d146040193107f4402a833b191fb</action_type>
+        <action_type_parent display_value="Calculate POS Impact">1d4ec9ce04cd53107f4402a833b191aa</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>d6f0d146040193107f4402a833b191fb</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Store Issue - POS &amp; Printer Routing">ca1dd9ca044193107f4402a833b1910e</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 14:20:49</sys_created_on>
+        <sys_id>c21dd9ca044193107f4402a833b19144</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 14:20:49</sys_updated_on>
+        <ui_id>c6a6ca73-eaae-4a07-b95d-a50d871a231f</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1WXU/bMBT9L3luKqd20oS3CYSEtA1pbLwgFN34o7XkJiFxKF3Ff991k/SDFUol2APjJZKP77XPOblH8s3S08I78USkSBCyiDASJDQgY8UYGUFMaRYkQRB7Ay+HmcRKXdeNTDlYOSmqBeL3YBq3sVyeVhJhkQZD3lSVzO1wt/jxEcuFrksDi+vjuvhUG4Gb3snN7cAroUIyVlbeyfLJ1mvVGMik2SfnOZl2UTq8tpXOJ936a3fIVQ8WlXCkgoEnH6zMhUQ2CkwtB94McgHWndUjqFtc5mYDTHVu8TTPFT/U+jfeFxNCXKWSqJDLdne9TDszW1idgQWk0nDbVF0pnxaay7r1RkgFjbGn21hbcFlaXeRti4XM9N2FaWb599YRb31A/+8QaWokIUsn1XHvhKiraTH/0bM81/nKlW7TFBzMegUWvcsa6/gsvUb/fGJzi/xltDRyhjemMyhLRNKyKu716hYkPRtODC6GyhRzZFfrST4E7hQO8RfA8BzxsxV8DZV2cr/hMdjsrvuV67tGXrgxgjiUELKRH2Ui85mQ4AMRoU9xvqSggSJh4D0OvHpRnxqo641R+IfSu8bJbG3rDEpbj10Lr3RpvyCpe9l58TjosyhfnF65GVIDuaxTUczzAzncFO7L4PH5Osywz9cOxX20u1zh6MvJ6hdsB+tijXbJGr1Zsth/mauNzbvB2hj9T5IVURKxZBT640yGPiMZ9ZMwyvwIWJYoAZzF7B2SlcBLc0vFZkRtYcGkq0E9EK2tyjfJ1is49tnaJbmX+XHpop/p+gjpYkmgOBlRDJYKfExUjOmiyg8pC7gKQ5pk4Xuk68VXF6NbM1qBcOrn6HExPxSwneLXviH3dB2Zw8Nq1jl8Kuc5mce8IdnnG/IjvCGjJEuycQj+SIUYyDElfpzE+ImVkFwxwjh5wyze/gGZhOui0Q0AAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=c21dd9ca044193107f4402a833b19144"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Record">9d09f99587003300663ca1bb36cb0ba3</action_type>
+        <action_type_parent display_value="Look Up Record">b93f42810b30030085c083eb37673a63</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>9d09f99587003300663ca1bb36cb0ba3</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Store Issue - POS &amp; Printer Routing">ca1dd9ca044193107f4402a833b1910e</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 14:20:49</sys_created_on>
+        <sys_id>421dd9ca044193107f4402a833b19145</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 14:20:49</sys_updated_on>
+        <ui_id>78906866-6a31-4b1e-ab25-406e266c77c5</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VY227bOBD9FUHPjlfyTXbeigReBOg2QOPtS7cgKJGyiaVJlaSSOkH+fYciZQu+C3WABPvImSF5ZuacEe3vLyEj4XVIJtEkn0yG4ySK+v0oGo36GY7TtD/K0ijFg7ATCrykEGlwyiksHzEv7VqvNCo1VWiuZFmAgzBdcLz65v1/enO2YJwoKsLr7z86YYEVHGeoCq9ftlzn4uE4pRxCZx7QFj6zKtZLVPmc7XNzW/DFOaQiFkrUCekvQwWhgCHHXNNOuMSCYCPVam1RFJN7wTeGBRMGTgxt8C/NnuHecWTjcgpZZdT51kvkK+TM+S02+MGoMjOl8qHZQrKMalcPQnNccnPTtLmA+8IwKdwWl7bbLXm5FF9cOcL1AXVDwAL9QoQWNlGL3KeRPyzk09ca5ZSJqibeyWWG+XqFjVEsLY3F8xJSTpdwEFriomBijgolH1m1GbAsu3MOi27O5RNcqtlcdHFmgXehrrg7BfttZf6GFbNZ/AXHwGYAxDgwBLkWalmqqpSPKOOlrhwKC+3OCl87lok3HGu9yRxKjn6WFrerg88YuaLZLZlihfkERzxSn9xrp5bE8CgFJxvKZVIQZlHohi6s758StpK7WfBQFoVUZlcdB6JaiuU00losN02o++B72ezYPu87wMsmvphsBlH0kYQDl78/3bRXgivBCTnE5CjJyIZPGjiMXC0betjlfmuenwGh5vm9ZWaQrg6h8jTPGeVk39dhah1bX4fe//Pr8C5JDoAIct1jgjNRfeoB6Fuxf3iUemm8xbOKXo03krVhne1qAAdGBs+tlXAGnFoJD3B3MHN49kCs531Fme1ZXxu9APoXE0C/dxkBvKzTXBdyT83r153tZh3/bOPxdjxQsLEhft0nsFZ3xm3v7L3uCrjfSsFNsjnP7QHOXfgZeECRnbccAQvY6u9DTr/oiZE5NZvb6ygizRPm/+7ze8ahulFVem/wpIyP/qpJG09KlqMldI4V8PJVNANyaIQVRbksBUH+zbshku1kzpQ2Pnh30HyloB8RSBBmYBY0qKKDdXTLD/HpPOpS3uVBnYi/TQeQSFAlEqwTaZd2m6E1uODj9NJDa4oZr7oBP2eKRjupUlIdGFwnGnmEEWdOtTNBxRcF9ftjb58E9o6/E1g/xG/jy4+mjOJ00MOjpB/HURRHJInGSRKPR2k+wskg32gUIS0ymKZwcg5UgeNRTY26z9Hu/HEjte2gOQNVTcFbKewP6V5iAgsL+hvUsE4D9wMllZJTLLYmygy+E39MPX7P1+G7myof4p+iks22K+1Me2v9Vu+Gkv0t2M+S3lmKjWnUG8ckuxoncXI1yMnoakLw8ApP0mHSJzQb5Jd8Cvz4D97d9cVyFQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=421dd9ca044193107f4402a833b19145"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Store Issue - POS &amp; Printer Routing">ca1dd9ca044193107f4402a833b1910e</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 14:20:49</sys_created_on>
+        <sys_id>ce1dd9ca044193107f4402a833b19145</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 14:20:49</sys_updated_on>
+        <ui_id>576882f7-fcb4-451a-ae4f-c6140acd0410</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1W207jQAz9lSrPTZRLm17eVlRISCxIsOKFZSNnxi0jTS47MwG6Uf99nWTSRoCASryg3T5UGtvHc3xiO7mtHcGdpTNB7geLIGZREEWh74fzSZDGURqEPALEwBk7OWRIkQpZoTidH0BWjaGuTxSCQZ4EHquUwtzsduTnQpcStjc2jCzsXkhOfmd5ezd2SlCU0aBylvUz10cpSUhRUuhVz+k5R7MtmzMvWJURr0T0xnOLXFnP6GxFHgI1dAJ/7OCTwZwjEVmD1Dh2Msg5mEJtnaVRFRmoaH6Zy+0+4l7kpis0gyct/tDNE7+JWyNVxqwI+2NiBerM6xUYuKbMzFRqr1chGOpOE45rqKQ5Gdq6gMvSiCLvIAZS2aMLWWX5RaeIs08weB6VJhJYNnU2zLuy1tf3xeNVT/JU5K0ktkRZMJD7ExijRFqZhk7toMRW4wzKUuSbpFTFg2jBRCXzNpIO3loWj3SnFpvcA9bw9khV8E7JvmrNN6BEU8R3SkPg3djRW30iQetDKaRh8rtqmHSF2RKSVoVWgqTthAbMlCjNN7rqAS3x3dg2fTp9q8PY4tBQg5yHxn9KdM4ShQaETLQpEr/5V5gIrSt8OQHXjXN0Zp3HDcMHqPbD8KNtgdep23l4YTsfYkcXncNOw/TTpmH+labBlvHlx+G9IfDDN9fsoJPavteDASiVKJQw25+V70e8rlkMMYNZ5CIAuhPwZ266mHIXpj6fzwIIo2Dt9aDd7pfISio60bSs8agcQyDl6VPSLIIu8qNSdRBKQoqS3O0j26iiKvsss/nCj+dx7MYQBe4kDdCFNJy6Ez/GMI7ZbMamXvcCoiza0Juwg4YvN8B/wd4T7Lit+IHe7bfiqUDJ9SvN3K9EzOhJGUy65n62Fq1zdGOd+w+FT9uNQey3vy+0If+Z74W7v1M6VjwmCwAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=ce1dd9ca044193107f4402a833b19145"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Store Issue - POS &amp; Printer Routing">ca1dd9ca044193107f4402a833b1910e</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>0c27e7f2-9fd4-448e-801a-cbeca99599fe</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 14:20:49</sys_created_on>
+        <sys_id>861dd9ca044193107f4402a833b19146</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 14:20:49</sys_updated_on>
+        <ui_id>65c09638-c59d-400f-ad1c-588141420725</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVXU/bMBT9K1Ge2yhp2gJ9Q3RISHxMBfHCUHRr3xRrjp3ZDtBF/e+7SZxSAWIgoUloeYjk+2Gfc3JPfFOHgoezcIw8Tg6SKUuTNB3F8Wh/nCyn6TIZ8RQQk3AQKiiQKg0ybTit70FWTaCujwyCQ54lEauMQeU2G8pzYUsJ62tfRhF2JySnfDi7uR2EJRja0aEJZ/Wz1HshSViipNJFj+k5RrcumzXXrCoIVyb64KnvnPtMcDKnDDU1cJJ4EOKjQ8WRgOQgLQ7CAhQHp806nDlTUYBI8wsl19uKO6FcR7SARyt+08njuKnLkZgxL8J2mXmBunA+BweXtDNzldnqpQVD22nCMYdKuqPdWFdwUTqhVdfiYCn7bi2rQp13ioTbDXa+R2UJBJYNzwZ5Ryu/vNMPix7ksVCtJJ6i1AzkdgXOGbGsXAOnDlFiq3EBZSnUKiuNvhdtM0EpopWkRZRL/UBnWrFSEbAGd0SqQnRM8XkbvgYjGhJntA01bwahXdsjCdY+USENs19Vg6Qj5ilkrQqtBFk7CU0zM6J0h3TUPXrgm4Ef+uXkrQljB08DtbPn0+A/ZlaxzKADITPrdBY3b4OZsLbClw64bJLBiU9+zAzvgNqb4aodgdehez+8iJ3u9gbnXcK7YfJpbtj/Sm7wNL68Hf5mgnj05m92Z5Laubc7BnjQ5memNBH+UcVxyr8nweHpt8VVYJs/qtPBAldECWRwBgpWaGZ1zaYwZbCXDhEAh2OI94bLgwkfwiTm+3sJjNIkj2iYrFav3SL/4siPOfMd+vXOPBYouX1F0N6WWBBXh1kn8DNr+mRw7ZPby+rT/JlM4/b5Qi79X+6sPkigN5vbP46P2na2CQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=861dd9ca044193107f4402a833b19146"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=ca1dd9ca044193107f4402a833b1910e"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=ca1dd9ca044193107f4402a833b1910e^sys_idNOT IN4a1dd9ca044193107f4402a833b19142"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">b11d99ca044193107f4402a833b191e4</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Store Issue - POS &amp; Printer Routing">ca1dd9ca044193107f4402a833b1910e</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>4</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 14:20:49</sys_created_on>
+        <sys_id>4a1dd9ca044193107f4402a833b19142</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:07:46</sys_updated_on>
+        <ui_id>0c27e7f2-9fd4-448e-801a-cbeca99599fe</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VXWvbMBT9K0PPjvFHnDR5KymFQbfCWvqyFXMtyY2YLHmSnNQL+e+7sh0ntBlb6R73Zh3pXp1zdA/eEd24unH2Xl9aK54UWX59DIhQHsPvHVFQcbIkVCsmnNAq74CAbEA2fgM/mbC1hPbhiNC1kMzwoVsNBmscN2S5e7ElGBaUEZTxgsY0TWZpEkXJxTQuZmkRJywFDik2lFBwiUdXBxofbjok+C0/19Yet84I9TSsb4YudwdQG+ZZxVFA+LPjinHkU4K0PCAVKAZOm3ZEDAd2q+QRWAvlesEVPFvxEy9MsswfLDlKpIMb4zIfnOrh8gocIJWGusaMxmlBue3NYbyERrrVKdYfuK291L7EQSEP1Vo2lfrcO0LGBicP01gkwWuv1FMfdJR3a739cmB5LVTnyrApNQU5rsChd0XjPJ8d4ZJX2CivoK7R0bw2eiO6YuRShU8SF2Ep9RYv9dMVAvXEQzQWwmvErzr4AYzwKj5hGyzuaRZgBc27ScR2aBMn+4DY1q4kWHsUie7mPxpPsZc8iMt7f3wJNaJ2l3jzhg869sHrwT6Z6d2OzmBGYZ5OOACfTCGaT4pFxiaQRexiHkOSxmVYG6GNcO1+/62JopTFr7Pwjk5vy9ACsjKLo+x8hqazcxk6k543Bif5Q3D8q/1lbqIo+h+cdwdH2Lwf90Fbd/k/zM2jD0l/5+g1FRap3Xvs4+G/4TdaHC5BT6GtNt+9qCO2/wUfrFnngQYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=ca1dd9ca044193107f4402a833b1910e"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=ca1dd9ca044193107f4402a833b1910e"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_ca1dd9ca044193107f4402a833b1910e</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 14:20:49</sys_created_on>
+        <sys_id>461dd9ca044193107f4402a833b19138</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Retail Store Operations Command Centre" source="x_snc_retail_sto_0">7f03a77104c913107f4402a833b1915b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 14:20:49</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_ca1dd9ca044193107f4402a833b1910e</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 14:20:49</sys_created_on>
+        <sys_id>ca1dd9ca044193107f4402a833b1912d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Retail Store Operations Command Centre" source="x_snc_retail_sto_0">7f03a77104c913107f4402a833b1915b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 14:20:49</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_ca1dd9ca044193107f4402a833b1910e"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_ca1dd9ca044193107f4402a833b1910e"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>c46191ce04cd53107f4402a833b19115</sys_id>
+        <latest_snapshot>ca1dd9ca044193107f4402a833b1910e</latest_snapshot>
+        <compiler_build>glide-australia-02-11-2026__patch3-hotfix1-06-18-2026_06-19-2026_0938.zip</compiler_build>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=c46191ce04cd53107f4402a833b19115^sys_idNOT IN5e1dd9ca044193107f4402a833b19179"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.OncePerRecord</binding_strategy>
+        <plan>{"@class":"com.snc.process_flow.engine.serialization.plan_data.ChunkingPlanData","chunk_data":{"table":"sys_flow_trigger_plan","id":"5e1dd9ca044193107f4402a833b19179","name":"plan","plan_signature":null},"plan_data":"CHUNKING_PLAN"}</plan>
+        <plan_id>c46191ce04cd53107f4402a833b19115</plan_id>
+        <snapshot>17f7ad0204c193107f4402a833b191b4</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 14:20:50</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>5e1dd9ca044193107f4402a833b19179</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:07:46</sys_updated_on>
+        <trigger display_value="">c2d7690204c193107f4402a833b1913f</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=c46191ce04cd53107f4402a833b19115"/>
+</record_update>

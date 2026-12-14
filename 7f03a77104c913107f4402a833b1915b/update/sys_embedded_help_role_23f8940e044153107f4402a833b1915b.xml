@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>1000</order>
+        <role display_value="x_snc_retail_sto_0.store_asset_user" name="x_snc_retail_sto_0.store_asset_user">a7f8940e044153107f4402a833b19157</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 09:23:17</sys_created_on>
+        <sys_id>23f8940e044153107f4402a833b1915b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>a7f8940e044153107f4402a833b19157</sys_name>
+        <sys_package display_value="Retail Store Operations Command Centre" source="x_snc_retail_sto_0">7f03a77104c913107f4402a833b1915b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_update_name>sys_embedded_help_role_23f8940e044153107f4402a833b1915b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 09:23:17</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>

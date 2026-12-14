@@ -1,0 +1,898 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_cb_topic">
+    <sys_cb_topic action="INSERT_OR_UPDATE">
+        <applicability/>
+        <applicability_mode>query</applicability_mode>
+        <autopilot_topic>false</autopilot_topic>
+        <category/>
+        <channels/>
+        <connect_queue/>
+        <context_profiles/>
+        <description>Store point-of-sale billing terminal help. Use whenever a store user says: pos down, pos frozen, lane down, till down, billing counter not working, or receipt printer jam</description>
+        <dialog_acts_enabled>false</dialog_acts_enabled>
+        <expose_on_palette>false</expose_on_palette>
+        <flexible_conversation_switching>false</flexible_conversation_switching>
+        <foundational>false</foundational>
+        <graph>{
+  "graph_api_version": "1.0.82",
+  "goals": {
+    "primary": {
+      "id": "primary",
+      "trigger": {
+        "type": "primary"
+      },
+      "name": "primary",
+      "applicability": "",
+      "description": "",
+      "nodes": {
+        "dc755ade26884136b8321e7c7c163c63": {
+          "id": "dc755ade26884136b8321e7c7c163c63",
+          "stepType": "Start",
+          "name": "Start",
+          "greetingResponse": {
+            "mode": "simple",
+            "value": ""
+          }
+        },
+        "da532c0e6cc84370b1fce2231373dd90": {
+          "id": "da532c0e6cc84370b1fce2231373dd90",
+          "stepType": "TerminateGoal",
+          "name": "End",
+          "confirmationMessage": {
+            "mode": "simple",
+            "value": ""
+          }
+        },
+        "712f20473ba44017a828a4f4523d7aee": {
+          "id": "712f20473ba44017a828a4f4523d7aee",
+          "stepType": "StandaloneAIChoicePrompt",
+          "name": "Issue Type",
+          "purpose": {
+            "value": "",
+            "mode": "simple"
+          },
+          "instructions": {
+            "value": "",
+            "mode": "simple"
+          },
+          "inputs": [
+            {
+              "itemId": "c9c907fdb6464ed484cbed0cbc599cdf",
+              "displayName": "Issue Type",
+              "name": "issue_type",
+              "description": "Ask whether the issue is a frozen POS lane or a receipt printer issue",
+              "discoverable": true,
+              "dynamicDescription": {
+                "value": "",
+                "mode": "simple"
+              },
+              "type": "choice",
+              "variableId": "ed39b6f15c904e5a878f004e5b4c3b2c",
+              "choices": [
+                {
+                  "label": "Pos lane frozen",
+                  "value": "pos"
+                },
+                {
+                  "label": "Receipt printer issue",
+                  "value": "printer"
+                }
+              ],
+              "mode": "",
+              "script": "",
+              "condition": {
+                "value": "",
+                "mode": "glide_query"
+              },
+              "stepType": "ChoicePrompt",
+              "enforcePrompt": true,
+              "helpText": false,
+              "skippable": {
+                "value": "",
+                "mode": "query"
+              },
+              "applicability": {
+                "value": "",
+                "mode": "query"
+              },
+              "promptMessage": {
+                "value": [
+                  {
+                    "type": "paragraph",
+                    "children": [
+                      {
+                        "text": "Sorry to hear that during a busy shift! What is happening?"
+                      }
+                    ]
+                  }
+                ],
+                "mode": "simple"
+              },
+              "helpTextMessage": {
+                "value": "",
+                "mode": "simple"
+              },
+              "inputType": {
+                "format": "Text",
+                "script": ""
+              },
+              "isMultipleSelect": false,
+              "validation": "",
+              "autoSelect": true,
+              "hasCardHeader": false,
+              "cardMetadata": {
+                "mode": "card",
+                "metadataScript": "",
+                "cardTemplate": "",
+                "cardFields": {},
+                "cardDefinition": {}
+              }
+            }
+          ],
+          "outputs": [],
+          "advanced_parameters": "",
+          "confirmSummary": false,
+          "useSlots": false,
+          "slots": "",
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "hiddenVariableIds": [
+            "9e28008b17e14b2681f5c46586257e8d"
+          ],
+          "hiddenVariableNames": [
+            "ai_data_collector_712f20473ba44017a828a4f4523d7aee_output"
+          ],
+          "classificationEnabled": false,
+          "classificationOverrides": [],
+          "standalone": true,
+          "variableIds": [
+            "ed39b6f15c904e5a878f004e5b4c3b2c"
+          ]
+        },
+        "a91e599ecb14496a85880b30b5a974fe": {
+          "id": "a91e599ecb14496a85880b30b5a974fe",
+          "stepType": "Decision",
+          "name": "Decision"
+        },
+        "52fb14cec88c4c37bc8991f773d87589": {
+          "id": "52fb14cec88c4c37bc8991f773d87589",
+          "stepType": "AITextOutput",
+          "name": "POS Hard Restart SOP",
+          "description": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "1) Close the cash drawer. "
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "2) Hold power 10s. "
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "3) Wait 15s and power on."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": " 4) Wait for green light before sign-in."
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          }
+        },
+        "5eeddf82e69549daa64eb8b8ec2cef12": {
+          "id": "5eeddf82e69549daa64eb8b8ec2cef12",
+          "stepType": "AITextOutput",
+          "name": "Printer Reset SOP",
+          "description": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "1) Turn off power. "
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "2) Clear jammed paper. "
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "3) Close cover and hold Feed 3s while powering on"
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          }
+        },
+        "9fea81c39e604783836a14b24ee2a958": {
+          "id": "9fea81c39e604783836a14b24ee2a958",
+          "stepType": "StandaloneAIBooleanPrompt",
+          "name": "Fixed Check",
+          "purpose": {
+            "value": "",
+            "mode": "simple"
+          },
+          "instructions": {
+            "value": "",
+            "mode": "simple"
+          },
+          "inputs": [
+            {
+              "itemId": "6f4098cb2fd944a7a267b09763bb6bad",
+              "displayName": "Fixed Check",
+              "name": "fixed_check",
+              "description": "Ask if those steps fixed the issue",
+              "discoverable": true,
+              "dynamicDescription": {
+                "value": "",
+                "mode": "simple"
+              },
+              "type": "boolean",
+              "variableId": "51363c78fe404b3a89971a47543af47a",
+              "choices": [
+                {
+                  "label": "",
+                  "value": ""
+                },
+                {
+                  "label": "",
+                  "value": ""
+                }
+              ],
+              "mode": "",
+              "script": "",
+              "condition": {
+                "value": "",
+                "mode": "glide_query"
+              },
+              "stepType": "BooleanPrompt",
+              "enforcePrompt": false,
+              "helpText": false,
+              "skippable": {
+                "value": "",
+                "mode": "query"
+              },
+              "applicability": {
+                "value": "",
+                "mode": "query"
+              },
+              "promptMessage": {
+                "value": "",
+                "mode": "simple"
+              },
+              "helpTextMessage": {
+                "value": "",
+                "mode": "simple"
+              },
+              "inputType": {
+                "format": "Text",
+                "script": ""
+              },
+              "isMultipleSelect": false,
+              "validation": "",
+              "autoSelect": true,
+              "hasCardHeader": false,
+              "cardMetadata": {
+                "mode": "card",
+                "metadataScript": "",
+                "cardTemplate": "",
+                "cardFields": {},
+                "cardDefinition": {}
+              }
+            }
+          ],
+          "outputs": [],
+          "advanced_parameters": "",
+          "confirmSummary": false,
+          "useSlots": false,
+          "slots": "",
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "hiddenVariableIds": [
+            "9171c6e0854a4e2a8f2254121c60d4ea"
+          ],
+          "hiddenVariableNames": [
+            "ai_data_collector_9fea81c39e604783836a14b24ee2a958_output"
+          ],
+          "classificationEnabled": false,
+          "classificationOverrides": [],
+          "standalone": true,
+          "variableIds": [
+            "51363c78fe404b3a89971a47543af47a"
+          ]
+        },
+        "42ef98a81c78473587717a87df7dbebf": {
+          "id": "42ef98a81c78473587717a87df7dbebf",
+          "stepType": "StandaloneAIBooleanPrompt",
+          "name": "Fixed Check",
+          "purpose": {
+            "value": "",
+            "mode": "simple"
+          },
+          "instructions": {
+            "value": "",
+            "mode": "simple"
+          },
+          "inputs": [
+            {
+              "itemId": "2f9318c39f8c4ff6ba4fe8683fb06de8",
+              "displayName": "Fixed Check",
+              "name": "fixed_check_2",
+              "description": "Ask if those steps fixed the issue",
+              "discoverable": true,
+              "dynamicDescription": {
+                "value": "",
+                "mode": "simple"
+              },
+              "type": "boolean",
+              "variableId": "ce56763e2cdd481697d1e8bc7a112907",
+              "choices": [
+                {
+                  "label": "",
+                  "value": ""
+                },
+                {
+                  "label": "",
+                  "value": ""
+                }
+              ],
+              "mode": "",
+              "script": "",
+              "condition": {
+                "value": "",
+                "mode": "glide_query"
+              },
+              "stepType": "BooleanPrompt",
+              "enforcePrompt": false,
+              "helpText": false,
+              "skippable": {
+                "value": "",
+                "mode": "query"
+              },
+              "applicability": {
+                "value": "",
+                "mode": "query"
+              },
+              "promptMessage": {
+                "value": "",
+                "mode": "simple"
+              },
+              "helpTextMessage": {
+                "value": "",
+                "mode": "simple"
+              },
+              "inputType": {
+                "format": "Text",
+                "script": ""
+              },
+              "isMultipleSelect": false,
+              "validation": "",
+              "autoSelect": true,
+              "hasCardHeader": false,
+              "cardMetadata": {
+                "mode": "card",
+                "metadataScript": "",
+                "cardTemplate": "",
+                "cardFields": {},
+                "cardDefinition": {}
+              }
+            }
+          ],
+          "outputs": [],
+          "advanced_parameters": "",
+          "confirmSummary": false,
+          "useSlots": false,
+          "slots": "",
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "hiddenVariableIds": [
+            "de65aa0060bf4898a0c973ff1e417f9a"
+          ],
+          "hiddenVariableNames": [
+            "ai_data_collector_42ef98a81c78473587717a87df7dbebf_output"
+          ],
+          "classificationEnabled": false,
+          "classificationOverrides": [],
+          "standalone": true,
+          "variableIds": [
+            "ce56763e2cdd481697d1e8bc7a112907"
+          ]
+        },
+        "4d5d3f7b52e14199af6f33bb51335637": {
+          "id": "4d5d3f7b52e14199af6f33bb51335637",
+          "stepType": "Decision",
+          "name": "Decision"
+        },
+        "d89cb4ee6b58401a83bca545b8614d2a": {
+          "id": "d89cb4ee6b58401a83bca545b8614d2a",
+          "stepType": "Decision",
+          "name": "Decision"
+        },
+        "6d052ee1100d461a97c2d241b55cbce0": {
+          "id": "6d052ee1100d461a97c2d241b55cbce0",
+          "stepType": "AITextOutput",
+          "name": "Printer Fixed",
+          "description": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Say: Great! Glad the printer is working. No ticket needed"
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          }
+        },
+        "ec160f31b7a744d0bb04a10585c77821": {
+          "id": "ec160f31b7a744d0bb04a10585c77821",
+          "stepType": "AITextOutput",
+          "name": "POS Fixed",
+          "description": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Say: Great! Glad the POS lane is back up. No ticket needed."
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          }
+        },
+        "95a115897710415b82464aecef784182": {
+          "id": "95a115897710415b82464aecef784182",
+          "stepType": "LinkOutput",
+          "name": "POS Escalate",
+          "url": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "https://sya-nov-3729-0021.lab.service-now.com/sp?id=sc_cat_item&amp;sys_id=283afc06044d53107f4402a833b191e2"
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "label": {
+            "value": "",
+            "mode": "simple"
+          },
+          "header": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Report Store Issue"
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "linkType": "single",
+          "introMsg": {
+            "value": "",
+            "mode": "simple"
+          },
+          "listOfLinks": ""
+        },
+        "b6526b6d05254748accd6d77880638f8": {
+          "id": "b6526b6d05254748accd6d77880638f8",
+          "stepType": "LinkOutput",
+          "name": "Printer Escalate",
+          "url": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "https://sya-nov-3729-0021.lab.service-now.com/sp?id=sc_cat_item&amp;sys_id=283afc06044d53107f4402a833b191e2"
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "label": {
+            "value": "",
+            "mode": "simple"
+          },
+          "header": {
+            "value": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Report Store Issue"
+                  }
+                ]
+              }
+            ],
+            "mode": "simple"
+          },
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "linkType": "single",
+          "introMsg": {
+            "value": "",
+            "mode": "simple"
+          },
+          "listOfLinks": ""
+        }
+      },
+      "edges": [
+        {
+          "id": "abaf01366a6049fe8225fb3fca567cc1",
+          "edgeType": "Edge",
+          "source": "dc755ade26884136b8321e7c7c163c63",
+          "target": "712f20473ba44017a828a4f4523d7aee",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "ced08d6402cd4c079c9dd9ce8cebc89f",
+          "edgeType": "Edge",
+          "source": "712f20473ba44017a828a4f4523d7aee",
+          "target": "a91e599ecb14496a85880b30b5a974fe",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "8c358ea218b34e7db0192ed4ffb9063d",
+          "edgeType": "Branch",
+          "source": "a91e599ecb14496a85880b30b5a974fe",
+          "target": "52fb14cec88c4c37bc8991f773d87589",
+          "sourcePort": "",
+          "targetPort": "",
+          "expression": {
+            "value": "vaInputs.issue_type=pos",
+            "mode": "query"
+          },
+          "label": "POS"
+        },
+        {
+          "id": "a3024c5d4ffb4707942df4d4932cc011",
+          "edgeType": "Branch",
+          "source": "a91e599ecb14496a85880b30b5a974fe",
+          "target": "5eeddf82e69549daa64eb8b8ec2cef12",
+          "sourcePort": "",
+          "targetPort": "",
+          "expression": {
+            "value": "vaInputs.issue_type=printer",
+            "mode": "query"
+          },
+          "label": "Printer"
+        },
+        {
+          "id": "3319c4198e8a42819fe75c42581c8914",
+          "edgeType": "Edge",
+          "source": "52fb14cec88c4c37bc8991f773d87589",
+          "target": "9fea81c39e604783836a14b24ee2a958",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "db457e623b5c4c98aab1564d4124f271",
+          "edgeType": "Edge",
+          "source": "5eeddf82e69549daa64eb8b8ec2cef12",
+          "target": "42ef98a81c78473587717a87df7dbebf",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "6f860d0dc5d146dfb2b638e16a3cb279",
+          "edgeType": "Edge",
+          "source": "9fea81c39e604783836a14b24ee2a958",
+          "target": "4d5d3f7b52e14199af6f33bb51335637",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "f4080484df4f475ebb7c8c72416fd593",
+          "edgeType": "Edge",
+          "source": "42ef98a81c78473587717a87df7dbebf",
+          "target": "d89cb4ee6b58401a83bca545b8614d2a",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "f662d3bf6c004b63bcf57ab4e3ed483f",
+          "edgeType": "Branch",
+          "source": "d89cb4ee6b58401a83bca545b8614d2a",
+          "target": "6d052ee1100d461a97c2d241b55cbce0",
+          "sourcePort": "",
+          "targetPort": "",
+          "expression": {
+            "value": "vaInputs.fixed_check=true",
+            "mode": "query"
+          },
+          "label": "True"
+        },
+        {
+          "id": "ef4ac3a1fb2a485f990573329267a60d",
+          "edgeType": "Edge",
+          "source": "6d052ee1100d461a97c2d241b55cbce0",
+          "target": "da532c0e6cc84370b1fce2231373dd90",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "194f808094d84856b6b97e275c80ae8a",
+          "edgeType": "Branch",
+          "source": "4d5d3f7b52e14199af6f33bb51335637",
+          "target": "ec160f31b7a744d0bb04a10585c77821",
+          "sourcePort": "",
+          "targetPort": "",
+          "expression": {
+            "value": "vaInputs.fixed_check=true",
+            "mode": "query"
+          },
+          "label": "Fixed"
+        },
+        {
+          "id": "31e78156e3574c0aa360ef237a0406ab",
+          "edgeType": "Edge",
+          "source": "ec160f31b7a744d0bb04a10585c77821",
+          "target": "da532c0e6cc84370b1fce2231373dd90",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "6b4627ac1d7c42bdbcf4762fe4f5d2cf",
+          "edgeType": "Branch",
+          "source": "4d5d3f7b52e14199af6f33bb51335637",
+          "target": "95a115897710415b82464aecef784182",
+          "sourcePort": "",
+          "targetPort": "",
+          "expression": {
+            "value": "vaInputs.fixed_check=",
+            "mode": "query"
+          },
+          "label": "Not fixed"
+        },
+        {
+          "id": "243574ca0bbd45ae8a1bbd9bdcd9d346",
+          "edgeType": "Edge",
+          "source": "95a115897710415b82464aecef784182",
+          "target": "da532c0e6cc84370b1fce2231373dd90",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "3846286072794cfabdbbc3fe9718af80",
+          "edgeType": "Branch",
+          "source": "d89cb4ee6b58401a83bca545b8614d2a",
+          "target": "b6526b6d05254748accd6d77880638f8",
+          "sourcePort": "",
+          "targetPort": "",
+          "expression": {
+            "value": "vaInputs.fixed_check=false",
+            "mode": "query"
+          },
+          "label": "False"
+        },
+        {
+          "id": "1ef7475ef52d4cde8e8755bc11d81b30",
+          "edgeType": "Edge",
+          "source": "b6526b6d05254748accd6d77880638f8",
+          "target": "da532c0e6cc84370b1fce2231373dd90",
+          "sourcePort": "",
+          "targetPort": ""
+        }
+      ]
+    }
+  },
+  "variables": {
+    "current-user": {
+      "category": "vaInputs",
+      "id": "current-user",
+      "label": "User",
+      "name": "user",
+      "table": "sys_user",
+      "varType": "reference"
+    },
+    "9e28008b17e14b2681f5c46586257e8d": {
+      "id": "9e28008b17e14b2681f5c46586257e8d",
+      "name": "ai_data_collector_712f20473ba44017a828a4f4523d7aee_output",
+      "label": "Ai_data_collector_712f20473ba44017a828a4f4523d7aee_output",
+      "isReferenceable": false,
+      "varType": "string",
+      "category": "vaInputs",
+      "metadata": {
+        "libraryMappingType": "output"
+      }
+    },
+    "ed39b6f15c904e5a878f004e5b4c3b2c": {
+      "id": "ed39b6f15c904e5a878f004e5b4c3b2c",
+      "varType": "choice",
+      "category": "vaInputs",
+      "label": "Issue Type",
+      "name": "issue_type",
+      "choices": [
+        {
+          "label": "Pos lane frozen",
+          "value": "pos"
+        },
+        {
+          "label": "Receipt printer issue",
+          "value": "printer"
+        }
+      ],
+      "mode": "",
+      "table": "",
+      "aiInput": true,
+      "inputId": 0,
+      "nodeId": "712f20473ba44017a828a4f4523d7aee",
+      "isHidden": false,
+      "description": "Ask whether the issue is a frozen POS lane or a receipt printer issue",
+      "translation": true
+    },
+    "9171c6e0854a4e2a8f2254121c60d4ea": {
+      "id": "9171c6e0854a4e2a8f2254121c60d4ea",
+      "name": "ai_data_collector_9fea81c39e604783836a14b24ee2a958_output",
+      "label": "Ai_data_collector_9fea81c39e604783836a14b24ee2a958_output",
+      "isReferenceable": false,
+      "varType": "string",
+      "category": "vaInputs",
+      "metadata": {
+        "libraryMappingType": "output"
+      }
+    },
+    "51363c78fe404b3a89971a47543af47a": {
+      "id": "51363c78fe404b3a89971a47543af47a",
+      "varType": "boolean",
+      "category": "vaInputs",
+      "label": "Fixed Check",
+      "name": "fixed_check",
+      "choices": [
+        {
+          "label": "",
+          "value": ""
+        },
+        {
+          "label": "",
+          "value": ""
+        }
+      ],
+      "mode": "",
+      "table": "",
+      "aiInput": true,
+      "inputId": 0,
+      "nodeId": "9fea81c39e604783836a14b24ee2a958",
+      "isHidden": false,
+      "description": "Ask if those steps fixed the issue"
+    },
+    "de65aa0060bf4898a0c973ff1e417f9a": {
+      "id": "de65aa0060bf4898a0c973ff1e417f9a",
+      "name": "ai_data_collector_42ef98a81c78473587717a87df7dbebf_output",
+      "label": "Ai_data_collector_42ef98a81c78473587717a87df7dbebf_output",
+      "isReferenceable": false,
+      "varType": "string",
+      "category": "vaInputs",
+      "metadata": {
+        "libraryMappingType": "output"
+      }
+    },
+    "ce56763e2cdd481697d1e8bc7a112907": {
+      "id": "ce56763e2cdd481697d1e8bc7a112907",
+      "varType": "boolean",
+      "category": "vaInputs",
+      "label": "Fixed_check_ (2)",
+      "name": "fixed_check_2",
+      "choices": [
+        {
+          "label": "",
+          "value": ""
+        },
+        {
+          "label": "",
+          "value": ""
+        }
+      ],
+      "mode": "",
+      "table": "",
+      "aiInput": true,
+      "inputId": 0,
+      "nodeId": "42ef98a81c78473587717a87df7dbebf",
+      "isHidden": false,
+      "description": "Ask if those steps fixed the issue"
+    }
+  }
+}</graph>
+        <key_phrases/>
+        <library>false</library>
+        <live_agent>false</live_agent>
+        <model_type>llm</model_type>
+        <modify_confirmation_enabled>false</modify_confirmation_enabled>
+        <name>POS &amp; Printer Self-Help</name>
+        <nlu_intent/>
+        <nlu_intent_label/>
+        <nlu_model/>
+        <nlu_model_label/>
+        <nlu_provider/>
+        <palette_label/>
+        <roles/>
+        <root_topic_id/>
+        <secure_custom_input_control>false</secure_custom_input_control>
+        <source_topic_id/>
+        <sys_class_name>sys_cb_topic</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 11:25:40</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>029e75d60ccd13107f4425c6f4a6c3bc</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name>POS &amp; Printer Self-Help</sys_name>
+        <sys_package display_value="Retail Store Operations Command Centre" source="x_snc_retail_sto_0">7f03a77104c913107f4402a833b1915b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_update_name>sys_cb_topic_029e75d60ccd13107f4425c6f4a6c3bc</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-12 10:55:28</sys_updated_on>
+        <title>POS &amp; Printer Self-Help</title>
+        <triggerable_by_notification>false</triggerable_by_notification>
+        <type>STANDARD</type>
+    </sys_cb_topic>
+    <sys_translated_text action="delete_multiple" query="documentkey=029e75d60ccd13107f4425c6f4a6c3bc"/>
+</record_update>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_tab">
+    <par_dashboard_tab action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <background_color/>
+        <dashboard display_value="Retail Command Centre - Regional Operations">2720891a0c0513107f4425c6f4a6c3ca</dashboard>
+        <name>New Tab 71</name>
+        <order>0</order>
+        <sys_class_name>par_dashboard_tab</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 06:52:59</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>3320cd1a0c0513107f4425c6f4a6c35b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>New Tab 71</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Retail Store Operations Command Centre" source="x_snc_retail_sto_0">7f03a77104c913107f4402a833b1915b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_update_name>par_dashboard_tab_3320cd1a0c0513107f4425c6f4a6c35b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 06:52:59</sys_updated_on>
+    </par_dashboard_tab>
+</record_update>

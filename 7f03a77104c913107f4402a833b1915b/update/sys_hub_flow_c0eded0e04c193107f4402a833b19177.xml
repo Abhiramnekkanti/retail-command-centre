@@ -1,0 +1,892 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=525000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>campaign__generate_store_tasks</internal_name>
+        <label_cache>[{"name":"7231f756-5f11-4b4c-ae38-5d5185882d0a.Records","label":"2 - Look Up Records➛Store Records","reference":"x_snc_retail_sto_0_store","reference_display":"Store","type":"records","base_type":"records","usedInstances":{"8eb2c5c5-d07a-41c8-8f10-2f81f0ec75cd":["items"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created_1.current","label":"Trigger - Record Created➛Campaign Record","reference":"x_snc_retail_sto_0_campaign","reference_display":"Campaign","type":"reference","base_type":"reference","usedInstances":{"f93da19d-6cd7-493d-8d53-8905adfa5e52":["campaign_type"]},"attributes":{}},{"name":"8eb2c5c5-d07a-41c8-8f10-2f81f0ec75cd.item","label":"3 - For Each➛Store Record","reference":"x_snc_retail_sto_0_store","reference_display":"Store","type":"reference","base_type":"reference","usedInstances":{"f93da19d-6cd7-493d-8d53-8905adfa5e52":["store"]},"attributes":{"pills_draggable_inside_block":"true","pills_draggable_outside_block":"false"}},{"name":"Created_1.current.instructions","label":"Trigger - Record Created➛Campaign Record➛Instructions","reference":"","reference_display":"Instructions","type":"string","base_type":"string","parent_table_name":"x_snc_retail_sto_0_campaign","column_name":"instructions","usedInstances":{"f93da19d-6cd7-493d-8d53-8905adfa5e52":["short_description","description"]}},{"name":"Created_1.current.due_date","label":"Trigger - Record Created➛Campaign Record➛Due date","reference":"","reference_display":"Due date","type":"glide_date_time","base_type":"glide_date_time","parent_table_name":"x_snc_retail_sto_0_campaign","column_name":"due_date","usedInstances":{"f93da19d-6cd7-493d-8d53-8905adfa5e52":["description","due_date"]}},{"name":"Created_1.current.name","label":"Trigger - Record Created➛Campaign Record➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"x_snc_retail_sto_0_campaign","column_name":"name","usedInstances":{"f93da19d-6cd7-493d-8d53-8905adfa5e52":["short_description"]}},{"name":"5d9c2952-0484-4284-9dec-3dacf2986bef.Record","label":"1 - Look Up Record➛Group Record","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","usedInstances":{"f93da19d-6cd7-493d-8d53-8905adfa5e52":["assignment_group"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}}]</label_cache>
+        <master_snapshot>50efed02040593107f4402a833b1919c</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Campaign - Generate Store Tasks</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>acef2142040593107f4402a833b19108</remote_trigger_id>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 15:34:07</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>c0eded0e04c193107f4402a833b19177</sys_id>
+        <sys_mod_count>13</sys_mod_count>
+        <sys_name>Campaign - Generate Store Tasks</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Retail Store Operations Command Centre" source="x_snc_retail_sto_0">7f03a77104c913107f4402a833b1915b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_update_name>sys_hub_flow_c0eded0e04c193107f4402a833b19177</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:42:54</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>fcef2142040593107f4402a833b19132</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=c0eded0e04c193107f4402a833b19177"/>
+    <sys_variable_value action="delete_multiple" query="document_key=c0eded0e04c193107f4402a833b19177"/>
+    <sys_flow_record_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="x_snc_retail_sto_0_campaign">^EQ<item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </condition>
+        <name/>
+        <on_delete>false</on_delete>
+        <on_insert>true</on_insert>
+        <on_update>false</on_update>
+        <published_version/>
+        <run_flow_in>background</run_flow_in>
+        <run_on_extended>false</run_on_extended>
+        <run_when_setting>both</run_when_setting>
+        <run_when_user_list/>
+        <run_when_user_setting>any</run_when_user_setting>
+        <sys_class_name>sys_flow_record_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 15:42:54</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>acef2142040593107f4402a833b19108</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:42:54</sys_updated_on>
+        <table>x_snc_retail_sto_0_campaign</table>
+        <trigger_definition/>
+    </sys_flow_record_trigger>
+    <sys_trigger_runner_mapping action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <data>{"run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any","run_on_extended":"false"}</data>
+        <identifier>c0eded0e04c193107f4402a833b19177</identifier>
+        <identifier_type>flow</identifier_type>
+        <runner>FDTriggerRunner</runner>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 15:42:54</sys_created_on>
+        <sys_id>acef2142040593107f4402a833b19109</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:42:54</sys_updated_on>
+        <trigger display_value="">acef2142040593107f4402a833b19108</trigger>
+    </sys_trigger_runner_mapping>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=c0eded0e04c193107f4402a833b19177^sys_idNOT INacef2142040593107f4402a833b19109"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=c0eded0e04c193107f4402a833b19177"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=c0eded0e04c193107f4402a833b19177^sys_idNOT INc0eded0e04c193107f4402a833b19178"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>c0eded0e04c193107f4402a833b19177</id>
+        <name>Campaign - Generate Store Tasks</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 15:34:07</sys_created_on>
+        <sys_id>c0eded0e04c193107f4402a833b19178</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:34:07</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=c0eded0e04c193107f4402a833b19178"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=c0eded0e04c193107f4402a833b19177^sys_idNOT IN73fd654e04c193107f4402a833b19174,fbfd654e04c193107f4402a833b19112"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Campaign - Generate Store Tasks">c0eded0e04c193107f4402a833b19177</model>
+        <model_id>c0eded0e04c193107f4402a833b19177</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_c0eded0e04c193107f4402a833b19177</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 15:34:40</sys_created_on>
+        <sys_id>73fd654e04c193107f4402a833b19174</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:42:51</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=73fd654e04c193107f4402a833b19174"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Campaign - Generate Store Tasks">c0eded0e04c193107f4402a833b19177</model>
+        <model_id>c0eded0e04c193107f4402a833b19177</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_c0eded0e04c193107f4402a833b19177</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 15:34:39</sys_created_on>
+        <sys_id>fbfd654e04c193107f4402a833b19112</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:42:51</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=fbfd654e04c193107f4402a833b19112"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=c0eded0e04c193107f4402a833b19177"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=c0eded0e04c193107f4402a833b19177"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=c0eded0e04c193107f4402a833b19177^sys_idNOT IN2ffd654e04c193107f4402a833b1910b"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Campaign - Generate Store Tasks">c0eded0e04c193107f4402a833b19177</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 15:34:39</sys_created_on>
+        <sys_id>2ffd654e04c193107f4402a833b1910b</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:42:52</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VYXW/iOBT9K1GedqWOlA8opW8ztKOt1G21wOw+VJ3IcWyw1jhM7KRlR/3ve50PCPmgUKBDX5CwjX3u8bnnXvPw0+TIJ9y8NMfI58Q8M5lQJBKIjxdzAsNKD3sCzfTcDIkAqTBamJcqismZSaNwNiazOUcKFlPEJQyGUUAi89I+MxPEYzJayJsAdoLfp9vke5r5NHx/9qTAXkQUYtyTKvQsD6PZHLGJgFUBk7D/4u988WA1g6eMBxER5uXD45k5RxFsr/TRPytTCmLx1gI17rKImEaGKUZ9h1jYtV3HsSznomP7565vO4GLiGXBuipLlUhUA1krGsizIiIgwZKhGo8RQcG94IvliilcQ8bZDD1L9h/sfmHpdZRAVJhkc8uvXk5SNoynIcPkfq5YKLKRDGc2GfJ4Ju4y/JpeQlHMVUEvjMQS9iNzDVmDyBHR0TR8GhYHfmUijS6f5CFGfPkNKRUxP1ZE6qugjMOleBk3MoyjFP3wenA/vPL++Twe/HE99IbXo/HwZjC+vjJf0ri8H7HeMUOYY/GycF6WmvjKCNcXmDMuccTm6jNWLCnU+HK2UvggFAFLOampHBdTcl3lReybZG5ZrULHpRMLsX+//qsu6mzwbXoelLGnej4/RyggqEXPPi3pucxJA2jVQE857k3Kzke2kXbHsn6RuHMbe6u2Z2FA+NVqOxMmJxNQOxPzWGm2npBQ0gNPQ0HglXjUSwHTa2LPYnt5VdtRLOAH3vI+6gpPaVvyd8skwH2A7ByRH3FG+iewKlpQlZ4Ay+ltfsIwFkYI9wgfBo4jYEoZhf3Rmxma5ATDhpxgVdIE/SbL3/5kUjIxKQXRhiFlqAZheTpIzSgCzqDIPbE8HjL561eSVLitmMDbHaC42zT7bZtSn1DH6uncty3Xp7bVs7qIBq5lYaeU/XWIrdhVRUZHcYHdPECmAuZb6LNKfA7eKmfQVuJK1pVZkKCFk1vN4DDQ7ANBczS0imW6O3nmUqzZ8NW6ZjeFduA+AgUJgl8E21rnlq5JefgEdr2/Y/oI/zuJwlgEVc/SRxhMGKsVxm85nb8fzz1pGJHNeNZXnJJvri6lkDUSi6M5pkttv086xAKjdMEj/W6/72PkUNo77xHHrjjmClwj4g/hlK9IMmnSdJtrNsopaVLhDn65B8Cad+4McH/XzOXa6JnZ3Mdwx6cpER5AjTyu/a9mkhPOAlLMHdYDakcnq6w/lA/c5kHp0+lFH3ftXg/34MUELkA7xEd2x+mifu/cvehWXKAGbxN01cDWu7yj5EKmQFoc4ls2dVp/GBxTypIopQvX3tVeQHucboGyM0slVt+SkfpOGBl3ofh0s1pnjAhUzvRtfaSyvw0ofe3Gu6LyQzWttSGA5AuMryHRzW0LZyf3uqsoKlmP9UivO9K56Pap2+xStN/kUiuI7eBPvmvZMquS1vxsal+2zYqkMbla+403CLsinnIjsqFTOhQp9sFJcY5Hirt3d1ZkaOuT9i1gP1AVTFuTA5ZCDYF4IS07/FVowIQBZxqMGvn/oiQw/IWhpgQY5tCVw/mGBrOvtW+oPHVkS33/UlzZK6BWEGHYyBu206t1Fd28x9ucBD3U7botXXm/+jZvgvlKFCdf+XbOpKQpMTeWv932re7ZWABLQl7XyZal7aBRN9e3/aJurHCvRb1/7dr0z0IDihOtSo//Ay3F3lN6IAAA</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=c0eded0e04c193107f4402a833b19177^sys_idNOT IN095e218e04c193107f4402a833b1913e,a71f29ce04c193107f4402a833b1912f,3d1e294e04c193107f4402a833b191f5"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type>
+        <action_type_parent display_value="Look Up Records">d1c56ec50b30030085c083eb37673a50</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>43400a1587003300663ca1bb36cb0b4b</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Campaign - Generate Store Tasks">c0eded0e04c193107f4402a833b19177</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 15:36:07</sys_created_on>
+        <sys_id>095e218e04c193107f4402a833b1913e</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:55:08</sys_updated_on>
+        <ui_id>7231f756-5f11-4b4c-ae38-5d5185882d0a</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VX22rjMBD9laBnE+wmTbt9W1IKC71AU/pSipBlORGryF5JzqUh/74jS3ZM4nYTcKFlXwKaGUlnZs4ZKy8bxBN0hS7TYRiS6PzyIgwHgzAcjQaURHE8GNE4jIcxCpAkcwaRhsSCwXJBRGHXK6wlxYoZwgXWJsOh/VU2JOE6F2T97CMn3kxnXCSKSXT18hqgnCg42DCFrjZ7rmORCRIzAaFPHtoeUrPO6yUufc5229zWu3eOTCUWShggtjJMJgwwpERoFqA5kQmBHNa1RTGSPEixM8y4NHAissErzd/g3svQxqUMsqLM+eol9hVy5vSaGDIxqqCmUD6UzjJOmXb1SFhKCmHGTZsLeMgNz6Tb4tJ2uzNRzOW9KweqD6gaApZCAwiW20Qtcp9GOplly8cK5Q2XZU28U2SUiHpFjFE8LozFs0FMsDkchOckz7mc4lxlC15uBizz/lTAop+KbAmXaj6VfUIt8D7UlfRvwH5dmp+J4jaLOzgGNgMgLoAh2LVQZ4UqS7nAVBS6dCgitTsLbQOk13osiNa7zKHk+E9hcbs6+IyxK5rdQhXPzU84YsF8ctvgKHGchzvK0Uwm3KLQDYUcKqFjEZQIKhGMmxDaYHk5HNhu2w7wcog6kwPk8Z0EAZd/PT2cznBXgn/QnF58SLLzHZ90pgx2teyW50dAqHj+YJnZi9fvofI0TzkTSdvUv7GOval/9n9O/S9JcgCUYNc9LgWX5SccgH4W+8OPR+yPPZ6V9Npxv7QRTQ81QHom672drIQj4FRKmMDdvSeHpwViNe9LyuzP+sroBTDoTACDs24EsKnTrAvZUvPq1Wa7WcW/2XiyHw8UbGyItm0CO+nO6NQ7z7aHAh6cpOAm2Zzn+h3Odfy8e0eRwWeOgBls9fdhp1+85MmUmd3tVVSSmSURv9v8nnG4alSZ3ic8FYcfynYU7SQKSoF/TRqa13wrRvA8OpwhUeDMp42QI7BU5bgjq95jDaYVoR8joHQ2LXvTnCO/aqsn+bDDB+OX/ZJWzWrVYNWzb/EPqzshvP4FBDEDrFIQAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=095e218e04c193107f4402a833b1913e"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Record">2de05916c31332002841b63b12d3aee1</action_type>
+        <action_type_parent display_value="Create Record">02f0b88cc3c632002841b63b12d3aeff</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>2de05916c31332002841b63b12d3aee1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Campaign - Generate Store Tasks">c0eded0e04c193107f4402a833b19177</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>8eb2c5c5-d07a-41c8-8f10-2f81f0ec75cd</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 15:39:33</sys_created_on>
+        <sys_id>a71f29ce04c193107f4402a833b1912f</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:55:08</sys_updated_on>
+        <ui_id>f93da19d-6cd7-493d-8d53-8905adfa5e52</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VTW/bMAz9K4HOsSHbSerkNrQodtharC166TpBluhEmPxRSU6bBfnvo/yRBl2DdcB2KLCcIvKRenwi6bstUZIsyCwCOp1HM5FESRJTGqeTKJslWRTLhANMyJiUvABEOp5pYO1hTNZcN974xGwpmAHHlWbWVYyy1YP/Y4A5br8jVCpba7657SM+fhlde/fopnOLldLSQEkWd/djUnODFzgwZLF94XorXc0z0Ai98XyP0Heb+lXbp8PY0UXnqIz0fOiYwJODUgISybm2MCYFLyXHajZk4UyDBgNcXpZ6s0esVOkwIfHYJ6t+4LUp9bgcsDIBnW9/ZL1anTk/445fY2bhGtNDxapSAmyniYScN9qdHto6wGXtVFV2IW2ZfXSlm6K86CQh+wTD46ClsUgCal+nZ96XkV+vqsergeW5KltJeqeuBNf7E3fOqKxxns+WgIYCE7GC17Uql6w21Vq1wcilCJcaD2Guq0e81KplGXLhiYcoKw/P0X7Wmm+5Ub6Kz5gGg3djYjf2VHNrn2tBEdlD45l0lfU1sE4GHyKMqt0HvGANPd3deJgDCXR+tLGi7LmR2ta3BzMgeFFz5Mh8B31tKE3kdnuKneBAsigUjUHR3G73rR2LAZBCFoupmAaSnvBgEok0SPOIBnGeRjkFcTIVMlQOCh+4qozzArUFoDxHbwk9SYx4E1aVtu0tBFkf0+DLI+R4wIBAMCqPJbdPuzRVUw9BUzkX8XwaB3SSToIJyhjMJYggkVzk8TydZZCHVyBwqDCLgbWCR1Y1Dpuhv9g/G3bKr5vjv87/SOc/XMG/n5RhBZ8r0NK+MjrD/oUCH9gB60bpxQ7unaPb3tnv4ehv7eFoRtvfO9rGXXHvfhkffHePrOX7n1MZivmgCAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=a71f29ce04c193107f4402a833b1912f"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Record">9d09f99587003300663ca1bb36cb0ba3</action_type>
+        <action_type_parent display_value="Look Up Record">b93f42810b30030085c083eb37673a63</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>9d09f99587003300663ca1bb36cb0ba3</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Campaign - Generate Store Tasks">c0eded0e04c193107f4402a833b19177</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 15:35:04</sys_created_on>
+        <sys_id>3d1e294e04c193107f4402a833b191f5</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:55:08</sys_updated_on>
+        <ui_id>5d9c2952-0484-4284-9dec-3dacf2986bef</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VY227bOBD9FUHPjlfyTXbeFgm8KNA2QJPtS7cgKJGyiaVJlaSSJkH+vUORsgVbvgh1gAR95MyQPDNzzoj2t+eQkfAyJLNols9m42kSRcNhFE0mwwzHaTqcZGmU4lHYCwVeUYg0OOUUlveYl3atHzUqNVVooWRZgIMwXXD8+NX7//HmbMk4UVSEl9++98ICKzjOUBVePm+5TsXDcUo5hN55QFv4zGOxXqLK52wfm9uCz84hFbFQol5IfxoqCAUMOeaa9sIVFgQbqR7XFkUxuRF8Y1gyYeDE0Ab/1OwJ7p1GNi6nkFVGnW+9RL5CzpxfY4NvjSozUyofmi0ly6h29SA0xyU3V02bC7gpDJPCbXFpu92Slyvx2ZUjXB9QNwQs0C9EaGETtch9GvntUj58qVHOmahq4p1cZpivV9gYxdLSWDzPIeV0BQehFS4KJhaoUPKeVZsBy6q/4LDo51w+wKWaLUQfZxZ4H+qK+3OwX1fmr1gxm8UnOAY2AyDGgSHItVDLUlWlvEcZL3XlUFhod1b40rNMvOJY603mUHL0o7S4XR18xsgVzW7JFCvM33DEPfXJvfRqSYwPUnC2oVwmBWEWhW7owvr+K2Er+URVtgQWMQ3F2RXI/sCOkjmOt5bMVRNwWxJePDu2j20HePHEZxPPKIrek3zg8rennu56cCU4IoqYHCQZ2fBJS2WQq2VDFbv078zzEyDUPL+xzAzSx32oPM1zRjlp+0bMrWPrGzH4M78Rb5LkAIgg1z0mOBPVBx+Avhb7xwepl8ZbPKvo1XgpWRvW2a4GcGBk8NRZCSfAqZVwC3cHdw5PC8R63leU2Z71tdELYHg2AQwH5xHA8zrNdSFbal6/8Ww36/gnG4+344GCjQ3xS5vAOt0Zd71z8LIr4GEnBTfJ5jzXezh35sfgHkX2XnMELGGrvw85/aIHRhbUbG6vo4g0D5j/3+b3jEN1o6r0XuFhGR/8bZM2HpYsRyvoHCvg/atoBuTQCCuKclkKgvzLd0Mk28mcKW188O6g+UJBPyKQIMzALGlQRQfr6I4f4uN51KX8kAd1Iv42HUAiQZVIsE6kW9pdhtbojI/Tcw+tOWa86gb8qCka7aRKSbVncB1p5AFGnDjVTgQVnxXU74+9Ngm0jr8jWN/FL+Tzj6aM4nQ0wJNkGMdRFEckiaZJEk8naT7BySjfaBQhLTKYpnByDlSB41FNjbrP0e78cSO166A5AVVNwWsp7G/pQWICCwv6G9SwjgP3AyWVklMstibKHXwn/pp7/J6v4zc3Vd7F/0Ulu9uutDO11vq13g0l+1ewHyX9YCk2pdFgGpPsYprEycUoJ5OLGcHjCzxLx8mQ0GyUn/Mp8P0XVcV/ZHgVAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=3d1e294e04c193107f4402a833b191f5"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=c0eded0e04c193107f4402a833b19177"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=c0eded0e04c193107f4402a833b19177^sys_idNOT INa57ee18e04c193107f4402a833b1910c"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">04efed02040593107f4402a833b19105</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Campaign - Generate Store Tasks">c0eded0e04c193107f4402a833b19177</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="For Each">098e1dc5c3e232002841b63b12d3ae33</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 15:36:41</sys_created_on>
+        <sys_id>a57ee18e04c193107f4402a833b1910c</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:42:52</sys_updated_on>
+        <ui_id>8eb2c5c5-d07a-41c8-8f10-2f81f0ec75cd</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/51TTW/bMAz9Lzonhj/i1MmtwFCgh61AV/QyFAYt0YkwWdIkOaln+L+Pip106GnYyeIj+fieKI/M9MH2wb+Ye+/lQbP9j7cVkzpidB6ZFGzPsp1od1m640W+LfI0zatN1myLJstFASi2bMU0dEiVMmDnKTyB6mM8jnd5kbV35XZdtlm23jQbvgYsqnUpyqwqqyoXKSTPyI0TfpqoVUhvFQyv/8/Aj1IJh4sZC460BXRsP35KhcFiraBBRYMWBur/V8/XzsfF9Kc7iOwUuhsvfaKKPF0xfA+oBdKgFpTHFetACwjGDWwfXE+AQxBPWg23iqPUgehYrH338jdxZ2kaC1skRxzn5C2sl4ucYX40kuOTDdLoGQnQqKWHG9V3+tssP64AW+hVuK6AkN4TH9qoOapYJLXfj+b8fB34IPXF35JUhoO6RRCCk00f0Mc1oMKOiOoOrJX6UFtnTvLSTFq65KAoSFplzjQ0PssEeBSe0BVB8kD4lwv8Ck5GF1+Jhpqni/v6Vx/nzj4WxfVsmgo8d9KGe6I74SJueovvdWby88MQyKWngS8Re7z+DTEx0JIl/xs6G/czSv3Apj/PNtJmVwMAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=c0eded0e04c193107f4402a833b19177"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=c0eded0e04c193107f4402a833b19177"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_c0eded0e04c193107f4402a833b19177</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 15:34:40</sys_created_on>
+        <sys_id>b7fd654e04c193107f4402a833b1917a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Retail Store Operations Command Centre" source="x_snc_retail_sto_0">7f03a77104c913107f4402a833b1915b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:34:40</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_c0eded0e04c193107f4402a833b19177</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 15:34:40</sys_created_on>
+        <sys_id>fffd654e04c193107f4402a833b1916e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Retail Store Operations Command Centre" source="x_snc_retail_sto_0">7f03a77104c913107f4402a833b1915b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:34:40</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_c0eded0e04c193107f4402a833b19177"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_c0eded0e04c193107f4402a833b19177"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>campaign__generate_store_tasks</internal_name>
+        <label_cache>[{"name":"7231f756-5f11-4b4c-ae38-5d5185882d0a.Records","label":"2 - Look Up Records➛Store Records","reference":"x_snc_retail_sto_0_store","reference_display":"Store","type":"records","base_type":"records","usedInstances":{"8eb2c5c5-d07a-41c8-8f10-2f81f0ec75cd":["items"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created_1.current","label":"Trigger - Record Created➛Campaign Record","reference":"x_snc_retail_sto_0_campaign","reference_display":"Campaign","type":"reference","base_type":"reference","usedInstances":{"f93da19d-6cd7-493d-8d53-8905adfa5e52":["campaign_type"]},"attributes":{}},{"name":"8eb2c5c5-d07a-41c8-8f10-2f81f0ec75cd.item","label":"3 - For Each➛Store Record","reference":"x_snc_retail_sto_0_store","reference_display":"Store","type":"reference","base_type":"reference","usedInstances":{"f93da19d-6cd7-493d-8d53-8905adfa5e52":["store"]},"attributes":{"pills_draggable_inside_block":"true","pills_draggable_outside_block":"false"}},{"name":"Created_1.current.instructions","label":"Trigger - Record Created➛Campaign Record➛Instructions","reference":"","reference_display":"Instructions","type":"string","base_type":"string","parent_table_name":"x_snc_retail_sto_0_campaign","column_name":"instructions","usedInstances":{"f93da19d-6cd7-493d-8d53-8905adfa5e52":["short_description","description"]}},{"name":"Created_1.current.due_date","label":"Trigger - Record Created➛Campaign Record➛Due date","reference":"","reference_display":"Due date","type":"glide_date_time","base_type":"glide_date_time","parent_table_name":"x_snc_retail_sto_0_campaign","column_name":"due_date","usedInstances":{"f93da19d-6cd7-493d-8d53-8905adfa5e52":["description","due_date"]}},{"name":"Created_1.current.name","label":"Trigger - Record Created➛Campaign Record➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"x_snc_retail_sto_0_campaign","column_name":"name","usedInstances":{"f93da19d-6cd7-493d-8d53-8905adfa5e52":["short_description"]}},{"name":"5d9c2952-0484-4284-9dec-3dacf2986bef.Record","label":"1 - Look Up Record➛Group Record","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","usedInstances":{"f93da19d-6cd7-493d-8d53-8905adfa5e52":["assignment_group"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}}]</label_cache>
+        <master>true</master>
+        <name>Campaign - Generate Store Tasks</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Campaign - Generate Store Tasks">c0eded0e04c193107f4402a833b19177</parent_flow>
+        <remote_trigger_id/>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 15:42:53</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>50efed02040593107f4402a833b1919c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:42:53</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=50efed02040593107f4402a833b1919c"/>
+    <sys_variable_value action="delete_multiple" query="document_key=50efed02040593107f4402a833b1919c"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=50efed02040593107f4402a833b1919c"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=50efed02040593107f4402a833b1919c^sys_idNOT INd0efed02040593107f4402a833b1919d"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>50efed02040593107f4402a833b1919c</id>
+        <name>Campaign - Generate Store Tasks</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 15:42:53</sys_created_on>
+        <sys_id>d0efed02040593107f4402a833b1919d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:42:53</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=d0efed02040593107f4402a833b1919d"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=50efed02040593107f4402a833b1919c^sys_idNOT IN54efed02040593107f4402a833b1919e,98efed02040593107f4402a833b191be"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Campaign - Generate Store Tasks">50efed02040593107f4402a833b1919c</model>
+        <model_id>50efed02040593107f4402a833b1919c</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_50efed02040593107f4402a833b1919c</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 15:42:53</sys_created_on>
+        <sys_id>54efed02040593107f4402a833b1919e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:42:53</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=54efed02040593107f4402a833b1919e"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Campaign - Generate Store Tasks">50efed02040593107f4402a833b1919c</model>
+        <model_id>50efed02040593107f4402a833b1919c</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_50efed02040593107f4402a833b1919c</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 15:42:53</sys_created_on>
+        <sys_id>98efed02040593107f4402a833b191be</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:42:53</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=98efed02040593107f4402a833b191be"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=50efed02040593107f4402a833b1919c"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=50efed02040593107f4402a833b1919c"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=50efed02040593107f4402a833b1919c^sys_idNOT IN9cefed02040593107f4402a833b191f8"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Campaign - Generate Store Tasks">50efed02040593107f4402a833b1919c</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 15:42:54</sys_created_on>
+        <sys_id>9cefed02040593107f4402a833b191f8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:42:54</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VYXW/iOBT9K1GedqWOlA8opW8ztKOt1G21wOw+VJ3IcWyw1jhM7KRlR/3ve50PCPmgUKBDX5CwjX3u8bnnXvPw0+TIJ9y8NMfI58Q8M5lQJBKIjxdzAsNKD3sCzfTcDIkAqTBamJcqismZSaNwNiazOUcKFlPEJQyGUUAi89I+MxPEYzJayJsAdoLfp9vke5r5NHx/9qTAXkQUYtyTKvQsD6PZHLGJgFUBk7D/4u988WA1g6eMBxER5uXD45k5RxFsr/TRPytTCmLx1gI17rKImEaGKUZ9h1jYtV3HsSznomP7565vO4GLiGXBuipLlUhUA1krGsizIiIgwZKhGo8RQcG94IvliilcQ8bZDD1L9h/sfmHpdZRAVJhkc8uvXk5SNoynIcPkfq5YKLKRDGc2GfJ4Ju4y/JpeQlHMVUEvjMQS9iNzDVmDyBHR0TR8GhYHfmUijS6f5CFGfPkNKRUxP1ZE6qugjMOleBk3MoyjFP3wenA/vPL++Twe/HE99IbXo/HwZjC+vjJf0ri8H7HeMUOYY/GycF6WmvjKCNcXmDMuccTm6jNWLCnU+HK2UvggFAFLOampHBdTcl3lReybZG5ZrULHpRMLsX+//qsu6mzwbXoelLGnej4/RyggqEXPPi3pucxJA2jVQE857k3Kzke2kXbHsn6RuHMbe6u2Z2FA+NVqOxMmJxNQOxPzWGm2npBQ0gNPQ0HglXjUSwHTa2LPYnt5VdtRLOAH3vI+6gpPaVvyd8skwH2A7ByRH3FG+iewKlpQlZ4Ay+ltfsIwFkYI9wgfBo4jYEoZhf3Rmxma5ATDhpxgVdIE/SbL3/5kUjIxKQXRhiFlqAZheTpIzSgCzqDIPbE8HjL561eSVLitmMDbHaC42zT7bZtSn1DH6uncty3Xp7bVs7qIBq5lYaeU/XWIrdhVRUZHcYHdPECmAuZb6LNKfA7eKmfQVuJK1pVZkKCFk1vN4DDQ7ANBczS0imW6O3nmUqzZ8NW6ZjeFduA+AgUJgl8E21rnlq5JefgEdr2/Y/oI/zuJwlgEVc/SRxhMGKsVxm85nb8fzz1pGJHNeNZXnJJvri6lkDUSi6M5pkttv086xAKjdMEj/W6/72PkUNo77xHHrjjmClwj4g/hlK9IMmnSdJtrNsopaVLhDn65B8Cad+4McH/XzOXa6JnZ3Mdwx6cpER5AjTyu/a9mkhPOAlLMHdYDakcnq6w/lA/c5kHp0+lFH3ftXg/34MUELkA7xEd2x+mifu/cvehWXKAGbxN01cDWu7yj5EKmQFoc4ls2dVp/GBxTypIopQvX3tVeQHucboGyM0slVt+SkfpOGBl3ofh0s1pnjAhUzvRtfaSyvw0ofe3Gu6LyQzWttSGA5AuMryHRzW0LZyf3uqsoKlmP9UivO9K56Pap2+xStN/kUiuI7eBPvmvZMquS1vxsal+2zYqkMbla+403CLsinnIjsqFTOhQp9sFJcY5Hirt3d1ZkaOuT9i1gP1AVTFuTA5ZCDYF4IS07/FVowIQBZxqMGvn/oiQw/IWhpgQY5tCVw/mGBrOvtW+oPHVkS33/UlzZK6BWEGHYyBu206t1Fd28x9ucBD3U7botXXm/+jZvgvlKFCdf+XbOpKQpMTeWv932re7ZWABLQl7XyZal7aBRN9e3/aJurHCvRb1/7dr0z0IDihOtSo//Ay3F3lN6IAAA</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=50efed02040593107f4402a833b1919c^sys_idNOT IN50efed02040593107f4402a833b191f6,5cefed02040593107f4402a833b191f6,58efed02040593107f4402a833b191f7"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Record">9d09f99587003300663ca1bb36cb0ba3</action_type>
+        <action_type_parent display_value="Look Up Record">b93f42810b30030085c083eb37673a63</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>9d09f99587003300663ca1bb36cb0ba3</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Campaign - Generate Store Tasks">50efed02040593107f4402a833b1919c</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 15:42:53</sys_created_on>
+        <sys_id>50efed02040593107f4402a833b191f6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:42:53</sys_updated_on>
+        <ui_id>5d9c2952-0484-4284-9dec-3dacf2986bef</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VY227bOBD9FUHPjlfyTXbeFgm8KNA2QJPtS7cgKJGyiaVJlaSSJkH+vUORsgVbvgh1gAR95MyQPDNzzoj2t+eQkfAyJLNols9m42kSRcNhFE0mwwzHaTqcZGmU4lHYCwVeUYg0OOUUlveYl3atHzUqNVVooWRZgIMwXXD8+NX7//HmbMk4UVSEl9++98ICKzjOUBVePm+5TsXDcUo5hN55QFv4zGOxXqLK52wfm9uCz84hFbFQol5IfxoqCAUMOeaa9sIVFgQbqR7XFkUxuRF8Y1gyYeDE0Ab/1OwJ7p1GNi6nkFVGnW+9RL5CzpxfY4NvjSozUyofmi0ly6h29SA0xyU3V02bC7gpDJPCbXFpu92Slyvx2ZUjXB9QNwQs0C9EaGETtch9GvntUj58qVHOmahq4p1cZpivV9gYxdLSWDzPIeV0BQehFS4KJhaoUPKeVZsBy6q/4LDo51w+wKWaLUQfZxZ4H+qK+3OwX1fmr1gxm8UnOAY2AyDGgSHItVDLUlWlvEcZL3XlUFhod1b40rNMvOJY603mUHL0o7S4XR18xsgVzW7JFCvM33DEPfXJvfRqSYwPUnC2oVwmBWEWhW7owvr+K2Er+URVtgQWMQ3F2RXI/sCOkjmOt5bMVRNwWxJePDu2j20HePHEZxPPKIrek3zg8rennu56cCU4IoqYHCQZ2fBJS2WQq2VDFbv078zzEyDUPL+xzAzSx32oPM1zRjlp+0bMrWPrGzH4M78Rb5LkAIgg1z0mOBPVBx+Avhb7xwepl8ZbPKvo1XgpWRvW2a4GcGBk8NRZCSfAqZVwC3cHdw5PC8R63leU2Z71tdELYHg2AQwH5xHA8zrNdSFbal6/8Ww36/gnG4+344GCjQ3xS5vAOt0Zd71z8LIr4GEnBTfJ5jzXezh35sfgHkX2XnMELGGrvw85/aIHRhbUbG6vo4g0D5j/3+b3jEN1o6r0XuFhGR/8bZM2HpYsRyvoHCvg/atoBuTQCCuKclkKgvzLd0Mk28mcKW188O6g+UJBPyKQIMzALGlQRQfr6I4f4uN51KX8kAd1Iv42HUAiQZVIsE6kW9pdhtbojI/Tcw+tOWa86gb8qCka7aRKSbVncB1p5AFGnDjVTgQVnxXU74+9Ngm0jr8jWN/FL+Tzj6aM4nQ0wJNkGMdRFEckiaZJEk8naT7BySjfaBQhLTKYpnByDlSB41FNjbrP0e78cSO166A5AVVNwWsp7G/pQWICCwv6G9SwjgP3AyWVklMstibKHXwn/pp7/J6v4zc3Vd7F/0Ulu9uutDO11vq13g0l+1ewHyX9YCk2pdFgGpPsYprEycUoJ5OLGcHjCzxLx8mQ0GyUn/Mp8P0XVcV/ZHgVAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=50efed02040593107f4402a833b191f6"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type>
+        <action_type_parent display_value="Look Up Records">d1c56ec50b30030085c083eb37673a50</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>43400a1587003300663ca1bb36cb0b4b</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Campaign - Generate Store Tasks">50efed02040593107f4402a833b1919c</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 15:42:53</sys_created_on>
+        <sys_id>5cefed02040593107f4402a833b191f6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:42:53</sys_updated_on>
+        <ui_id>7231f756-5f11-4b4c-ae38-5d5185882d0a</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VX22rjMBD9laBnE+wmTbt9W1IKC71AU/pSipBlORGryF5JzqUh/74jS3ZM4nYTcKFlXwKaGUlnZs4ZKy8bxBN0hS7TYRiS6PzyIgwHgzAcjQaURHE8GNE4jIcxCpAkcwaRhsSCwXJBRGHXK6wlxYoZwgXWJsOh/VU2JOE6F2T97CMn3kxnXCSKSXT18hqgnCg42DCFrjZ7rmORCRIzAaFPHtoeUrPO6yUufc5229zWu3eOTCUWShggtjJMJgwwpERoFqA5kQmBHNa1RTGSPEixM8y4NHAissErzd/g3svQxqUMsqLM+eol9hVy5vSaGDIxqqCmUD6UzjJOmXb1SFhKCmHGTZsLeMgNz6Tb4tJ2uzNRzOW9KweqD6gaApZCAwiW20Qtcp9GOplly8cK5Q2XZU28U2SUiHpFjFE8LozFs0FMsDkchOckz7mc4lxlC15uBizz/lTAop+KbAmXaj6VfUIt8D7UlfRvwH5dmp+J4jaLOzgGNgMgLoAh2LVQZ4UqS7nAVBS6dCgitTsLbQOk13osiNa7zKHk+E9hcbs6+IyxK5rdQhXPzU84YsF8ctvgKHGchzvK0Uwm3KLQDYUcKqFjEZQIKhGMmxDaYHk5HNhu2w7wcog6kwPk8Z0EAZd/PT2cznBXgn/QnF58SLLzHZ90pgx2teyW50dAqHj+YJnZi9fvofI0TzkTSdvUv7GOval/9n9O/S9JcgCUYNc9LgWX5SccgH4W+8OPR+yPPZ6V9Npxv7QRTQ81QHom672drIQj4FRKmMDdvSeHpwViNe9LyuzP+sroBTDoTACDs24EsKnTrAvZUvPq1Wa7WcW/2XiyHw8UbGyItm0CO+nO6NQ7z7aHAh6cpOAm2Zzn+h3Odfy8e0eRwWeOgBls9fdhp1+85MmUmd3tVVSSmSURv9v8nnG4alSZ3ic8FYcfynYU7SQKSoF/TRqa13wrRvA8OpwhUeDMp42QI7BU5bgjq95jDaYVoR8joHQ2LXvTnCO/aqsn+bDDB+OX/ZJWzWrVYNWzb/EPqzshvP4FBDEDrFIQAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=5cefed02040593107f4402a833b191f6"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Record">2de05916c31332002841b63b12d3aee1</action_type>
+        <action_type_parent display_value="Create Record">02f0b88cc3c632002841b63b12d3aeff</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>2de05916c31332002841b63b12d3aee1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Campaign - Generate Store Tasks">50efed02040593107f4402a833b1919c</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>8eb2c5c5-d07a-41c8-8f10-2f81f0ec75cd</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 15:42:54</sys_created_on>
+        <sys_id>58efed02040593107f4402a833b191f7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:42:54</sys_updated_on>
+        <ui_id>f93da19d-6cd7-493d-8d53-8905adfa5e52</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VTW/bMAz9K4HOsSHbSerkNrQodtharC166TpBluhEmPxRSU6bBfnvo/yRBl2DdcB2KLCcIvKRenwi6bstUZIsyCwCOp1HM5FESRJTGqeTKJslWRTLhANMyJiUvABEOp5pYO1hTNZcN974xGwpmAHHlWbWVYyy1YP/Y4A5br8jVCpba7657SM+fhlde/fopnOLldLSQEkWd/djUnODFzgwZLF94XorXc0z0Ai98XyP0Heb+lXbp8PY0UXnqIz0fOiYwJODUgISybm2MCYFLyXHajZk4UyDBgNcXpZ6s0esVOkwIfHYJ6t+4LUp9bgcsDIBnW9/ZL1anTk/445fY2bhGtNDxapSAmyniYScN9qdHto6wGXtVFV2IW2ZfXSlm6K86CQh+wTD46ClsUgCal+nZ96XkV+vqsergeW5KltJeqeuBNf7E3fOqKxxns+WgIYCE7GC17Uql6w21Vq1wcilCJcaD2Guq0e81KplGXLhiYcoKw/P0X7Wmm+5Ub6Kz5gGg3djYjf2VHNrn2tBEdlD45l0lfU1sE4GHyKMqt0HvGANPd3deJgDCXR+tLGi7LmR2ta3BzMgeFFz5Mh8B31tKE3kdnuKneBAsigUjUHR3G73rR2LAZBCFoupmAaSnvBgEok0SPOIBnGeRjkFcTIVMlQOCh+4qozzArUFoDxHbwk9SYx4E1aVtu0tBFkf0+DLI+R4wIBAMCqPJbdPuzRVUw9BUzkX8XwaB3SSToIJyhjMJYggkVzk8TydZZCHVyBwqDCLgbWCR1Y1Dpuhv9g/G3bKr5vjv87/SOc/XMG/n5RhBZ8r0NK+MjrD/oUCH9gB60bpxQ7unaPb3tnv4ehv7eFoRtvfO9rGXXHvfhkffHePrOX7n1MZivmgCAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=58efed02040593107f4402a833b191f7"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=50efed02040593107f4402a833b1919c"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=50efed02040593107f4402a833b1919c^sys_idNOT INd4efed02040593107f4402a833b191f4"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">04efed02040593107f4402a833b19105</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Campaign - Generate Store Tasks">50efed02040593107f4402a833b1919c</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="For Each">098e1dc5c3e232002841b63b12d3ae33</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 15:42:53</sys_created_on>
+        <sys_id>d4efed02040593107f4402a833b191f4</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:42:53</sys_updated_on>
+        <ui_id>8eb2c5c5-d07a-41c8-8f10-2f81f0ec75cd</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/51TTW+jMBD9Lz4niI+QktyqVpUq7W6ltOplVaHBHhJrjc3aJimL8t93HAitelrtCebN13uPYWCm823n3Yu5dU7uNdv+fFswqQNG7wOTgm1ZshH1Jok3PEvXWRrHabFKqnVWJanIAMWaLZiGBqlSemwchUdQXYiH4SbNkvomXy/zOkmWq2rFl4BZscxFnhR5UaQihmiH3FjhzmdqFdK1CvrX/5/AD1IJi5OYFixx82jZdviS+ldxCipUVPo4qfsi1vdtCO1IYQK+TT27GaVHIJHGC4bvHrVAWl+DcrhgDWgB3tiebb3tCLAI4kmrfq44SO1pHAu1707+oY1JHIfCGkkQxzE5h+Xk4wjX9+DhmUZz39mplB+M5OhGKwTW0Cl/9xkbC55aL40eWzxU6tptVNfoH6MTbB5w/WyEdI5IYBuEBuqTjvr5YE67K8sHqS+mTEllOKg5Au+trDof+AwMFTY0qGygbaXel601R3lpJi5NtFcURLUyJ1oaTjkCHohH5CtED4TfX+BXsDKo+E5jqPm8YK53dwqc+9BCJpa/u8BkVDZpKEcbQgu3svW3tOCIE93zW7j6cfbsKZeOKLwE7PH6T4VETxck+WfoZOyvQP4DO/8FW6/c1Z0DAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=50efed02040593107f4402a833b1919c"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=50efed02040593107f4402a833b1919c"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_50efed02040593107f4402a833b1919c</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 15:42:53</sys_created_on>
+        <sys_id>10efed02040593107f4402a833b191c5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Retail Store Operations Command Centre" source="x_snc_retail_sto_0">7f03a77104c913107f4402a833b1915b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:42:53</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_50efed02040593107f4402a833b1919c</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 15:42:53</sys_created_on>
+        <sys_id>54efed02040593107f4402a833b191ba</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Retail Store Operations Command Centre" source="x_snc_retail_sto_0">7f03a77104c913107f4402a833b1915b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Retail Store Operations Command Centre">7f03a77104c913107f4402a833b1915b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:42:53</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_50efed02040593107f4402a833b1919c"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_50efed02040593107f4402a833b1919c"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>c0eded0e04c193107f4402a833b19177</sys_id>
+        <latest_snapshot>50efed02040593107f4402a833b1919c</latest_snapshot>
+        <compiler_build>glide-australia-02-11-2026__patch3-hotfix1-06-18-2026_06-19-2026_0938.zip</compiler_build>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=c0eded0e04c193107f4402a833b19177^sys_idNOT INa8ef2142040593107f4402a833b1910a"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.OncePerRecord</binding_strategy>
+        <plan>{"@class":"com.snc.process_flow.engine.serialization.plan_data.ChunkingPlanData","chunk_data":{"table":"sys_flow_trigger_plan","id":"a8ef2142040593107f4402a833b1910a","name":"plan","plan_signature":null},"plan_data":"CHUNKING_PLAN"}</plan>
+        <plan_id>c0eded0e04c193107f4402a833b19177</plan_id>
+        <snapshot>fba27586040593107f4402a833b19103</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 15:42:54</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>a8ef2142040593107f4402a833b1910a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:42:54</sys_updated_on>
+        <trigger display_value="">acef2142040593107f4402a833b19108</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=c0eded0e04c193107f4402a833b19177"/>
+</record_update>
